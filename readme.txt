@@ -3,8 +3,8 @@ Contributors: totalpressorg, andreadegiovine
 Tags: cpt, custom post types, custom fields, custom templates, custom taxonomies
 Donate link: https://totalpress.org/donate?utm_source=wordpress_org&utm_medium=plugin_page&utm_campaign=custom_post_types
 Requires at least: 4.0
-Tested up to: 6.3
-Stable tag: 4.0.12
+Tested up to: 6.4
+Stable tag: 5.0.0
 Requires PHP: 5.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -77,6 +77,8 @@ Add any type of **custom fields**:
 * Time picker;
 * Color picker;
 * File upload;
+* Embed - **PRO**;
+* Map - **PRO**;
 * Post relationship;
 * Taxonomy relationship;
 * User relationship - **PRO**;
@@ -95,7 +97,7 @@ The PRO version of the "**Custom post type**" plugin includes awesome features:
 ✔ **create custom templates;**
 ✔ **create custom admin pages;**
 ✔ **create custom admin notices;**
-✔ **+6 fields types;**
+✔ **+8 fields types;**
 ✔ **export settings;**
 ✔ **import settings;**
 ✔ **PRO updates;**
@@ -184,6 +186,21 @@ To **manually install** the "Custom post types" plugin you can download the late
 Now on the "Plugins" section of your WordPress dashboard you can see the "Custom post types" plugin, click on "Activate".
 
 == Changelog ==
+
+= 5.0.0 - 2023-11-06 =
+* FIX: stored XSS vulnerability in admin screens with UI labels (thanks to Taihei Shimamine);
+* FIX: repeater (remove the first item, and try to add a new item, this will overwrite the existing one);
+* FIX: nested repeater (after first save, the add field button add multiple times as nested repeater);
+* FIX: select2 conflicts;
+* FIX: refresh rewrite rules after created content updating;
+* FEAT: core refactoring to improve performance and security;
+* FEAT: apply WordPress standard quality code rules;
+* FEAT: check for pro min version;
+* FEAT: improve all plugin hooks/filters;
+* FEAT: Now can use on template {{cpt-field key=XXX}} instead [cpt-field key=XXX] (for all shortcode of this plugin);
+* FEAT: Now the [cpt-field]/[cpt-*-field] shortcode accept a new argument "output-filter", if set to "0" the meta value is returned from db without apply filters, default true;
+* FEAT: Now the [cpt-term] shortcode accept 2 new arguments: "output-type" links|names|ids, default links; "separator" default ", ";
+* DEPRECATED: hook cpt_field_types;
 
 = 4.0.12 - 2023-09-01 =
 * Fix bug on admin page registration and not admin logged (@mhannpannos);
