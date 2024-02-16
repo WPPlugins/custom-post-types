@@ -56,7 +56,7 @@ class CPT_Field_Text extends CPT_Field {
 	 * @return string
 	 */
 	public static function sanitize( $meta_value ) {
-		return sanitize_text_field( $meta_value );
+		return wp_kses_post( $meta_value );
 	}
 }
 

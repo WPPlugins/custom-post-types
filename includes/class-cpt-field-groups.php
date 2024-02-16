@@ -18,7 +18,7 @@ final class CPT_Field_Groups extends CPT_Component {
 	 * @return void
 	 */
 	public function init_hooks() {
-		add_action( 'init', array( $this, 'init_field_groups' ) );
+		add_action( 'init', array( $this, 'init_field_groups' ), PHP_INT_MAX );
 	}
 
 	/**
@@ -145,8 +145,6 @@ final class CPT_Field_Groups extends CPT_Component {
 				unset( $field_groups[ $i ] );
 				continue;
 			}
-
-			$field_group['label'] = esc_html( $field_group['label'] );
 
 			foreach ( $supports as $content ) {
 				$type = ! empty( $content['type'] ) ? $content['type'] : self::SUPPORT_TYPE_CPT;

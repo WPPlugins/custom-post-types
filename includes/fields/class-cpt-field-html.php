@@ -47,7 +47,7 @@ class CPT_Field_Html extends CPT_Field {
 	 * @return mixed|string
 	 */
 	public static function render( $input_name, $input_id, $field_config ) {
-		return ! empty( $field_config['extra']['content'] ) ? $field_config['extra']['content'] : '';
+		return ! empty( $field_config['extra']['content'] ) ? wp_kses_post( $field_config['extra']['content'] ) : '';
 	}
 }
 

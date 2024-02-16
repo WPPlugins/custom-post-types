@@ -50,23 +50,29 @@ final class CPT_Fields {
 		if ( ! $field_type ) {
 			return;
 		}
+        if( ! empty( $field_config['extra']['placeholder'] ) ){
+	        $field_config['extra']['placeholder'] = esc_html( $field_config['extra']['placeholder'] );
+        }
+        if( ! empty( $field_config['value'] ) && is_string( $field_config['value'] ) ){
+	        $field_config['value'] = esc_html( $field_config['value'] );
+        }
 		ob_start();
 		?>
 		<div
 			class="cpt-field"<?php echo ! empty( $field_config['wrap']['width'] ) ? ' style="width: ' . $field_config['wrap']['width'] . '%"' : ''; ?>
 			data-field-type="<?php echo $field_config['type']; ?>">
 			<div class="cpt-field-inner">
-				<input type="hidden" name="<?php echo $input_name; ?>" value="">
+				<input type="hidden" name="<?php echo esc_html( $input_name ); ?>" value="">
 				<?php
 				printf(
 					'<div class="cpt-field-wrap%s"%s><label for="%s">%s</label><div class="input">%s</div>%s</div>',
-					( ! empty( $field_config['wrap']['layout'] ) ? ' ' . $field_config['wrap']['layout'] : '' ) .
+					esc_html( ! empty( $field_config['wrap']['layout'] ) ? ' ' . $field_config['wrap']['layout'] : '' ) .
 					( $field_config['required'] ? ' cpt-field-required' : '' ) .
-					( ! empty( $field_config['wrap']['class'] ) ? ' ' . $field_config['wrap']['class'] : '' ) .
-					( ! empty( $field_config['extra']['prepend'] ) ? ' cpt-field-prepend' : '' ) .
-					( ! empty( $field_config['extra']['append'] ) ? ' cpt-field-append' : '' ),
-					! empty( $field_config['wrap']['id'] ) ? ' id="' . $field_config['wrap']['id'] . '"' : '',
-					$input_id,
+					esc_html( ! empty( $field_config['wrap']['class'] ) ? ' ' . $field_config['wrap']['class'] : '' ) .
+					esc_html( ! empty( $field_config['extra']['prepend'] ) ? ' cpt-field-prepend' : '' ) .
+					esc_html( ! empty( $field_config['extra']['append'] ) ? ' cpt-field-append' : '' ),
+					! empty( $field_config['wrap']['id'] ) ? ' id="' . esc_html( $field_config['wrap']['id'] ) . '"' : '',
+					esc_html( $input_id ),
 					wp_kses_post( $field_config['label'] ),
 					$field_type::render( $input_name, $input_id, $field_config ),
 					! empty( $field_config['info'] ) ? '<div class="description"><p>' . wp_kses_post( $field_config['info'] ) . '</p></div>' : ''
@@ -90,7 +96,7 @@ final class CPT_Fields {
 		ob_start();
 		wp_nonce_field( CPT_NONCE_KEY, 'fields-nonce' );
 		?>
-		<div class="cpt-fields-section" data-id="<?php echo $fields_group_id; ?>">
+		<div class="cpt-fields-section" data-id="<?php echo esc_html( $fields_group_id ); ?>">
 			<?php
 			foreach ( $fields as $field ) {
 				$field['value']           = $get_value_callback( $field['key'] );
@@ -123,9 +129,7 @@ final class CPT_Fields {
 			return;
 		}
 		$meta_values = isset( $_POST['meta-fields'] ) ? $_POST['meta-fields'] : array();
-
-		$field_group_id = $field_group['id'];
-		$fields         = $field_group['fields'];
+		$fields      = $field_group['fields'];
 
 		foreach ( $fields as $field ) {
 			$meta_key  = $field['key'];
@@ -134,7 +138,7 @@ final class CPT_Fields {
 				continue;
 			} elseif ( ! empty( $meta_values[ $meta_key ] ) ) {
 				$meta_value     = $meta_values[ $meta_key ];
-				$sanitize_value = apply_filters( 'cpt_field_sanitize', $meta_value, $meta_key, $meta_type, $field_group_id, $content_type, $content_id );
+				$sanitize_value = apply_filters( 'cpt_field_sanitize', $meta_value, $meta_key, $meta_type, $field_group, $content_type, $content_id );
 			} else {
 				$sanitize_value = '';
 			}

@@ -101,7 +101,8 @@ final class CPT_Ui extends CPT_Component {
 	 *
 	 * @return mixed|string
 	 */
-	public function sanitize_ui_id_fields( $meta_value, $meta_key, $meta_type, $field_group_id ) {
+	public function sanitize_ui_id_fields( $meta_value, $meta_key, $meta_type, $field_group ) {
+		$field_group_id = $field_group['id'];
 		if (
 			'id' == $meta_key && //phpcs:ignore Universal.Operators.StrictComparisons
 			in_array( $field_group_id, array( CPT_UI_PREFIX, CPT_UI_PREFIX . '_tax', CPT_UI_PREFIX . '_field', CPT_UI_PREFIX . '_page', CPT_UI_PREFIX . '_notice' ), true )

@@ -68,7 +68,7 @@ add_filter(
 );
 add_filter(
 	'cpt_field_sanitize',
-	function ( $meta_value, $meta_key, $meta_type, $field_group_id, $content_type, $content_id ) {
+	function ( $meta_value, $meta_key, $meta_type, $field_group, $content_type, $content_id ) {
 		$meta_value = apply_filters( 'cpt_sanitize_field_' . $meta_key, $meta_value );
 		$meta_value = apply_filters( 'cpt_sanitize_' . $content_id, $meta_value );
 		$meta_value = apply_filters( 'cpt_sanitize_' . $content_id . '_field_' . $meta_key, $meta_value );
