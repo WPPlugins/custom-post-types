@@ -57,22 +57,22 @@ final class CPT_Ui extends CPT_Component {
 	 * @return void
 	 */
 	public function feedback_actions() {
-		$nonce = ! empty( $_REQUEST['nonce'] ) && wp_verify_nonce( $_REQUEST['nonce'], CPT_NONCE_KEY );
+		$nonce = ! empty( $_GET['nonce'] ) && wp_verify_nonce( $_GET['nonce'], CPT_NONCE_KEY );
 		if ( ! $nonce ) {
 			return;
 		}
 
-		$action = ! empty( $_REQUEST['action'] ) && 'cpt-feedback' == $_REQUEST['action'] ? $_REQUEST['action'] : false; //phpcs:ignore Universal.Operators.StrictComparisons
+		$action = ! empty( $_GET['action'] ) && 'cpt-feedback' == $_GET['action'] ? $_GET['action'] : false; //phpcs:ignore Universal.Operators.StrictComparisons
 		if ( ! $action ) {
 			return;
 		}
 
 		$feedback = array();
-		if ( ! empty( $_REQUEST['reason'] ) ) {
-			$feedback[] = esc_textarea( $_REQUEST['reason'] );
+		if ( ! empty( $_GET['reason'] ) ) {
+			$feedback[] = esc_textarea( $_GET['reason'] );
 		}
-		if ( ! empty( $_REQUEST['suggestion'] ) ) {
-			$feedback[] = esc_textarea( $_REQUEST['suggestion'] );
+		if ( ! empty( $_GET['suggestion'] ) ) {
+			$feedback[] = esc_textarea( $_GET['suggestion'] );
 		}
 		if ( ! empty( $feedback ) ) {
 			$feedback = implode( ' # ', $feedback );

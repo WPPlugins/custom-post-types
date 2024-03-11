@@ -19,19 +19,23 @@ final class CPT_Ajax extends CPT_Component {
 			add_action(
 				'wp_ajax_' . $action,
 				function () use ( $args ) {
-					$nonce = ! empty( $_REQUEST['nonce'] ) && wp_verify_nonce( $_REQUEST['nonce'], CPT_NONCE_KEY );
+					if ( empty( $_SERVER['REQUEST_METHOD'] ) ) {
+						wp_send_json_error();
+					}
+					$data  = $_SERVER['REQUEST_METHOD'] === 'POST' ? $_POST : $_GET;
+					$nonce = ! empty( $data['nonce'] ) && wp_verify_nonce( $data['nonce'], CPT_NONCE_KEY );
 					if ( ! $nonce ) {
 						wp_send_json_error();
 					}
 					foreach ( $args['required'] as $param ) {
-						if ( empty( $_REQUEST[ $param ] ) ) {
+						if ( empty( $data[ $param ] ) ) {
 							wp_send_json_error();
 						}
 					}
 					if ( empty( $args['callback'] ) || ! is_callable( $args['callback'] ) ) {
 						wp_send_json_error();
 					}
-					$result = $args['callback']( $_REQUEST );
+					$result = $args['callback']( $data );
 					wp_send_json_success( $result );
 				}
 			);

@@ -18,6 +18,7 @@ final class CPT_Fields {
 		if ( empty( $key ) ) {
 			return;
 		}
+
 		return esc_html( 'meta-fields' . ( $parent_name ? $parent_name : '' ) . '[' . $key . ']' );
 	}
 
@@ -34,7 +35,25 @@ final class CPT_Fields {
 		$parent_id = $parent_id ? str_replace( '][', '-', $parent_id ) : '';
 		$parent_id = str_replace( '[', '-', $parent_id );
 		$parent_id = str_replace( ']', '', $parent_id );
+
 		return esc_html( 'meta-fields' . $parent_id . '-' . $key );
+	}
+
+	/**
+	 * @param $value
+	 *
+	 * @return mixed|string
+	 */
+	private function sanitize_recursive_value( $value ) {
+		if ( is_string( $value ) ) {
+			$value = esc_html( $value );
+		} elseif ( is_array( $value ) ) {
+			foreach ( $value as $i => $item ) {
+				$value[ $i ] = self::sanitize_recursive_value( $item );
+			}
+		}
+
+		return $value;
 	}
 
 	/**
@@ -50,17 +69,17 @@ final class CPT_Fields {
 		if ( ! $field_type ) {
 			return;
 		}
-        if( ! empty( $field_config['extra']['placeholder'] ) ){
-	        $field_config['extra']['placeholder'] = esc_html( $field_config['extra']['placeholder'] );
-        }
-        if( ! empty( $field_config['value'] ) && is_string( $field_config['value'] ) ){
-	        $field_config['value'] = esc_html( $field_config['value'] );
-        }
+		if ( ! empty( $field_config['extra']['placeholder'] ) ) {
+			$field_config['extra']['placeholder'] = esc_html( $field_config['extra']['placeholder'] );
+		}
+		if ( 'repeater' !== $field_config['type'] && ! empty( $field_config['value'] ) ) {
+			$field_config['value'] = self::sanitize_recursive_value( $field_config['value'] );
+		}
 		ob_start();
 		?>
 		<div
-			class="cpt-field"<?php echo ! empty( $field_config['wrap']['width'] ) ? ' style="width: ' . $field_config['wrap']['width'] . '%"' : ''; ?>
-			data-field-type="<?php echo $field_config['type']; ?>">
+				class="cpt-field"<?php echo ! empty( $field_config['wrap']['width'] ) ? ' style="width: ' . esc_html( $field_config['wrap']['width'] ) . '%"' : ''; ?>
+				data-field-type="<?php echo esc_html( $field_config['type'] ); ?>">
 			<div class="cpt-field-inner">
 				<input type="hidden" name="<?php echo esc_html( $input_name ); ?>" value="">
 				<?php
@@ -176,12 +195,13 @@ final class CPT_Fields {
 						array(
 							'get_callback' => function ( $item ) use ( $route, $group_id, $fields, $get_callback ) {
 								$content_id = $item['id'];
-								$values = array();
+								$values     = array();
 								foreach ( $fields as $field ) {
-									$meta_key = $field['key'];
-									$output_filter = apply_filters( 'cpt_rest_output', true, $meta_key, $route, $group_id, $content_id );
+									$meta_key            = $field['key'];
+									$output_filter       = apply_filters( 'cpt_rest_output', true, $meta_key, $route, $group_id, $content_id );
 									$values[ $meta_key ] = $get_callback( $meta_key, $content_id, $output_filter );
 								}
+
 								return $values;
 							},
 						)
@@ -530,6 +550,7 @@ final class CPT_Fields {
 					$field_group,
 					function ( $key ) use ( $item_id ) {
 						$key = str_replace( '-' . $item_id, '', $key );
+
 						return ! empty( $item_id ) ? get_post_meta( $item_id, $key, true ) : null;
 					}
 				);
@@ -547,6 +568,7 @@ final class CPT_Fields {
 					$field_group,
 					function ( $key, $value ) use ( $item_id ) {
 						$key = str_replace( '-' . $item_id, '', $key );
+
 						return update_post_meta( $item_id, $key, $value );
 					},
 					'menu-item',
@@ -568,6 +590,7 @@ final class CPT_Fields {
 	public function get_field_object( $meta_key, $content_type, $content_type_id ) {
 		$content_type_fields = cpt_utils()->get_fields_by_supports( "$content_type/$content_type_id" );
 		$field_object        = ! empty( $content_type_fields[ $meta_key ] ) ? $content_type_fields[ $meta_key ] : null;
+
 		return $field_object;
 	}
 
@@ -602,8 +625,10 @@ final class CPT_Fields {
 					print_r( $meta_value, true )
 				);
 			}
+
 			return '';
 		}
+
 		return apply_filters( 'cpt_field_get', $meta_value, $meta_key, $meta_type, $content_type_id, $content_id );
 	}
 
@@ -642,6 +667,7 @@ final class CPT_Fields {
 	public function get_field( $type ) {
 
 		$field_class = ! empty( $this->types[ $type ] ) ? $this->types[ $type ] : false;
+
 		return $field_class;
 	}
 }
