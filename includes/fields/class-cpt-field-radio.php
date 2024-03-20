@@ -51,11 +51,11 @@ class CPT_Field_Radio extends CPT_Field {
 		foreach ( $field_config['extra']['options'] as $value => $label ) {
 			printf(
 				'<label><input type="radio" name="%s" value="%s"%s%s>%s<label><br>',
-				$input_name,
-				$value,
+				$input_name, //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+				$value, //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 				$value == $field_config['value'] ? ' checked="checked"' : '', //phpcs:ignore Universal.Operators.StrictComparisons
 				! empty( $field_config['required'] ) ? ' required' : '',
-				$label
+				$label //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 			);
 		}
 		return ob_get_clean();

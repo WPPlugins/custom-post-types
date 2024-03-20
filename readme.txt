@@ -4,12 +4,12 @@ Tags: cpt, custom post types, custom fields, custom templates, custom taxonomies
 Donate link: https://totalpress.org/donate?utm_source=wordpress_org&utm_medium=plugin_page&utm_campaign=custom_post_types
 Requires at least: 4.0
 Tested up to: 6.4
-Stable tag: 5.0.2
+Stable tag: 5.0.3
 Requires PHP: 5.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Custom Post Types, Custom Fields, Custom Taxonomies, Custom Templates, Custom Admin Pages and Custom Admin Notices easily, directly from the WordPress dashboard without writing code.
+Custom Post Types, Custom Fields, Custom Taxonomies, Custom Templates, Custom Admin Pages, Custom Admin Notices. Directly from the WP dashboard.
 
 == Description ==
 
@@ -186,6 +186,9 @@ To **manually install** the "Custom post types" plugin you can download the late
 Now on the "Plugins" section of your WordPress dashboard you can see the "Custom post types" plugin, click on "Activate".
 
 == Changelog ==
+
+= 5.0.3 - 2024-03-20 =
+* FIX: improve plugin bug feedback;
 
 = 5.0.2 - 2024-03-11 =
 * FIX: improve plugin self-request security;

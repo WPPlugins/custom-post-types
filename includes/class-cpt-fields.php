@@ -93,7 +93,7 @@ final class CPT_Fields {
 					! empty( $field_config['wrap']['id'] ) ? ' id="' . esc_html( $field_config['wrap']['id'] ) . '"' : '',
 					esc_html( $input_id ),
 					wp_kses_post( $field_config['label'] ),
-					$field_type::render( $input_name, $input_id, $field_config ),
+					$field_type::render( $input_name, $input_id, $field_config ), //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 					! empty( $field_config['info'] ) ? '<div class="description"><p>' . wp_kses_post( $field_config['info'] ) . '</p></div>' : ''
 				);
 				?>
@@ -122,7 +122,7 @@ final class CPT_Fields {
 				$field_type               = $field['type'];
 				$field                    = apply_filters( 'cpt_field_args', $field, $field_type );
 				$field['fields_group_id'] = $fields_group_id;
-				echo $this->get_field_template( $field );
+				echo $this->get_field_template( $field ); //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 			}
 			?>
 		</div>
@@ -237,10 +237,11 @@ final class CPT_Fields {
 					$field_group['id'],
 					$field_group['label'],
 					function ( $post ) use ( $field_group ) {
+                        //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 						echo $this->get_fields_section(
 							$field_group,
-							function ( $key ) use ( $post ) {
-								return ! empty( $post->ID ) ? get_post_meta( $post->ID, $key, true ) : null;
+							function ( $key ) use ( $post ) { //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+								return ! empty( $post->ID ) ? get_post_meta( $post->ID, $key, true ) : null; //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 							}
 						);
 					},
@@ -289,10 +290,11 @@ final class CPT_Fields {
 			add_action(
 				$action,
 				function ( $term ) use ( $field_group ) {
+					//phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 					echo $this->get_fields_section(
 						$field_group,
-						function ( $key ) use ( $term ) {
-							return ! empty( $term->term_id ) ? get_term_meta( $term->term_id, $key, true ) : null;
+						function ( $key ) use ( $term ) { //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+							return ! empty( $term->term_id ) ? get_term_meta( $term->term_id, $key, true ) : null; //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 						}
 					);
 				}
@@ -339,9 +341,10 @@ final class CPT_Fields {
 					$field_group['id'],
 					$field_group['label'],
 					function () use ( $options_page, $field_group ) {
+						//phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 						echo $this->get_fields_section(
 							$field_group,
-							function ( $key ) {
+							function ( $key ) { //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 								return get_option( $key );
 							}
 						);
@@ -388,10 +391,11 @@ final class CPT_Fields {
 			add_action(
 				$action,
 				function ( $user ) use ( $field_group ) {
+					//phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 					echo $this->get_fields_section(
 						$field_group,
-						function ( $key ) use ( $user ) {
-							return ! empty( $user->ID ) ? get_user_meta( $user->ID, $key, true ) : null;
+						function ( $key ) use ( $user ) { //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+							return ! empty( $user->ID ) ? get_user_meta( $user->ID, $key, true ) : null; //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 						}
 					);
 				}
@@ -444,10 +448,11 @@ final class CPT_Fields {
 					$field_group['id'],
 					$field_group['label'],
 					function ( $post ) use ( $field_group ) {
+						//phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 						echo $this->get_fields_section(
 							$field_group,
-							function ( $key ) use ( $post ) {
-								return ! empty( $post->ID ) ? get_post_meta( $post->ID, $key, true ) : null;
+							function ( $key ) use ( $post ) { //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+								return ! empty( $post->ID ) ? get_post_meta( $post->ID, $key, true ) : null; //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 							}
 						);
 					},
@@ -496,10 +501,11 @@ final class CPT_Fields {
 					$field_group['id'],
 					$field_group['label'],
 					function ( $comment ) use ( $field_group ) {
+						//phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 						echo $this->get_fields_section(
 							$field_group,
-							function ( $key ) use ( $comment ) {
-								return ! empty( $comment->comment_ID ) ? get_comment_meta( $comment->comment_ID, $key, true ) : null;
+							function ( $key ) use ( $comment ) { //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+								return ! empty( $comment->comment_ID ) ? get_comment_meta( $comment->comment_ID, $key, true ) : null; //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 							}
 						);
 					},
@@ -546,10 +552,11 @@ final class CPT_Fields {
 				}
 
 				echo '<div class="description description-wide">';
+				//phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 				echo $this->get_fields_section(
 					$field_group,
-					function ( $key ) use ( $item_id ) {
-						$key = str_replace( '-' . $item_id, '', $key );
+					function ( $key ) use ( $item_id ) { //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+						$key = str_replace( '-' . $item_id, '', $key ); //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 
 						return ! empty( $item_id ) ? get_post_meta( $item_id, $key, true ) : null;
 					}

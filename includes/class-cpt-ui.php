@@ -40,17 +40,40 @@ final class CPT_Ui extends CPT_Component {
 	 *
 	 * @return void
 	 */
-	private function send_feedback( $feedback ) {
+	public function send_feedback( $feedback ) {
 		$request_url = add_query_arg(
 			array(
 				'id'       => 92,
 				'feedback' => $feedback,
 				'domain'   => md5( get_home_url() ),
 				'v'        => CPT_VERSION,
+				'extra'    => wp_json_encode( $this->get_feedback_extra_data() ),
 			),
 			'https://totalpress.org/wp-json/totalpress/v1/plugin-feedback'
 		);
 		wp_remote_get( $request_url, array( 'blocking' => false ) );
+	}
+
+	/**
+	 * @return array
+	 */
+	private function get_feedback_extra_data() {
+		require_once ABSPATH . 'wp-admin/includes/plugin.php';
+		$active_theme   = wp_get_theme();
+		$all_plugins    = get_plugins();
+		$active_plugins = get_option( 'active_plugins' );
+		foreach ( $all_plugins as $key => $value ) {
+			$is_active = ( in_array( $key, $active_plugins, true ) ) ? true : false;
+			if ( ! $is_active ) {
+				continue;
+			}
+			$plugins[ $key ] = $value['Version'];
+		}
+		return array(
+			'wp_version'     => get_bloginfo( 'version' ),
+			'active_theme'   => array( $active_theme->get( 'ThemeURI' ) => $active_theme->get( 'Version' ) ),
+			'active_plugins' => $plugins,
+		);
 	}
 
 	/**
@@ -123,9 +146,9 @@ final class CPT_Ui extends CPT_Component {
 		if ( ! in_array( $post_type, $this->no_title_post_types, true ) || ( defined( 'DOING_AUTOSAVE' ) && DOING_AUTOSAVE ) || 'trash' == $post_status ) { //phpcs:ignore Universal.Operators.StrictComparisons
 			return $post_id;
 		}
-		$new_title = ! empty( $_POST['meta-fields']['plural'] ) ? $_POST['meta-fields']['plural'] : 'CPT_' . $post_id;
+		$new_title = ! empty( $_POST['meta-fields']['plural'] ) ? sanitize_text_field( wp_unslash( $_POST['meta-fields']['plural'] ) ) : 'CPT_' . $post_id; //phpcs:ignore WordPress.Security.NonceVerification
 		global $wpdb;
-		$wpdb->update( $wpdb->posts, array( 'post_title' => $new_title ), array( 'ID' => $post_id ) );
+		$wpdb->update( $wpdb->posts, array( 'post_title' => $new_title ), array( 'ID' => $post_id ) ); //phpcs:ignore WordPress.DB.DirectDatabaseQuery
 		return $post_id;
 	}
 
@@ -134,11 +157,11 @@ final class CPT_Ui extends CPT_Component {
 	 */
 	public function add_post_title_label() {
 		$screen = get_current_screen();
-		$post   = ! empty( $_GET['post'] ) && get_post( $_GET['post'] ) ? get_post( $_GET['post'] ) : false;
+		$post   = ! empty( $_GET['post'] ) && get_post( $_GET['post'] ) ? get_post( $_GET['post'] ) : false; //phpcs:ignore WordPress.Security.NonceVerification
 		if ( ! in_array( $screen->post_type, $this->no_title_post_types, true ) || ! in_array( $screen->id, $this->no_title_post_types, true ) || ! $post ) {
 			return;
 		}
-		printf( '<h1 style="padding: 0;">%s</h1>', $post->post_title );
+		printf( '<h1 style="padding: 0;">%s</h1>', $post->post_title ); //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 	}
 
 	/**

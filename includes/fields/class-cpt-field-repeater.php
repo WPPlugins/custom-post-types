@@ -39,18 +39,18 @@ class CPT_Field_Repeater extends CPT_Field {
 		ob_start();
 		?>
 		<div class="cpt-repeater-section"
-			data-fields="<?php echo htmlspecialchars( wp_json_encode( $fields ), ENT_QUOTES, 'UTF-8' ); ?>"
-			data-parent="<?php echo $parent_base; ?>"
-			data-fields-group="<?php echo $fields_group_id; ?>"
+			data-fields="<?php echo htmlspecialchars( wp_json_encode( $fields ), ENT_QUOTES, 'UTF-8' ); //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"
+			data-parent="<?php echo $parent_base; //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"
+			data-fields-group="<?php esc_attr_e( $fields_group_id ); ?>"
 		>
 			<?php
 			foreach ( $values as $i => $value ) {
 				$parent = $parent_base . '[' . $i . ']';
-				echo self::render_group( $fields, $parent, $fields_group_id, $value );
+				echo self::render_group( $fields, $parent, $fields_group_id, $value ); //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 			}
 			?>
 		</div>
-		<button class="cpt-repeater-add" title="<?php _e( 'Add', 'custom-post-types' ); ?>">
+		<button class="cpt-repeater-add" title="<?php esc_attr_e( 'Add', 'custom-post-types' ); ?>">
 			<span class="dashicons dashicons-insert"></span>
 		</button>
 		<?php
@@ -72,13 +72,13 @@ class CPT_Field_Repeater extends CPT_Field {
 			<div class="cpt-repeater-buttons">
 				<div class="order"></div>
 				<button class="button cpt-repeater-button button-secondary move"
-						title="<?php _e( 'Reorder', 'custom-post-types' ); ?>"
-						aria-label="<?php _e( 'Reorder', 'custom-post-types' ); ?>">
+						title="<?php esc_attr_e( 'Reorder', 'custom-post-types' ); ?>"
+						aria-label="<?php esc_attr_e( 'Reorder', 'custom-post-types' ); ?>">
 					<span class="dashicons dashicons-move"></span>
 				</button>
 				<button class="button cpt-repeater-button button-secondary remove"
-						title="<?php _e( 'Remove', 'custom-post-types' ); ?>"
-						aria-label="<?php _e( 'Remove', 'custom-post-types' ); ?>">
+						title="<?php esc_attr_e( 'Remove', 'custom-post-types' ); ?>"
+						aria-label="<?php esc_attr_e( 'Remove', 'custom-post-types' ); ?>">
 					<span class="dashicons dashicons-remove"></span>
 				</button>
 			</div>
@@ -95,7 +95,7 @@ class CPT_Field_Repeater extends CPT_Field {
 									$extra_field['value']           = isset( $value['extra'][ $extra_field['key'] ] ) ? $value['extra'][ $extra_field['key'] ] : '';
 									$extra_field['parent']          = $parent_field . '[extra]';
 									$extra_field['fields_group_id'] = $fields_group_id;
-									echo cpt_fields()->get_field_template( $extra_field );
+									echo cpt_fields()->get_field_template( $extra_field ); //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 								}
 							}
 							?>
@@ -105,20 +105,20 @@ class CPT_Field_Repeater extends CPT_Field {
 					$field['value']           = isset( $value[ $field['key'] ] ) ? $value[ $field['key'] ] : '';
 					$field['parent']          = $parent_field;
 					$field['fields_group_id'] = $fields_group_id;
-					echo cpt_fields()->get_field_template( $field );
+					echo cpt_fields()->get_field_template( $field ); //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 				}
 				?>
 			</div>
 			<div class="cpt-repeater-remove" aria-hidden="true">
 				<button class="button button-secondary abort"
-						title="<?php _e( 'Cancel', 'custom-post-types' ); ?>"
-						aria-label="<?php _e( 'Cancel', 'custom-post-types' ); ?>">
-					<?php _e( 'Cancel', 'custom-post-types' ); ?>
+						title="<?php esc_attr_e( 'Cancel', 'custom-post-types' ); ?>"
+						aria-label="<?php esc_attr_e( 'Cancel', 'custom-post-types' ); ?>">
+					<?php esc_attr_e( 'Cancel', 'custom-post-types' ); ?>
 				</button>
 				<button class="button button-primary confirm"
-						title="<?php _e( 'Confirm', 'custom-post-types' ); ?>"
-						aria-label="<?php _e( 'Confirm', 'custom-post-types' ); ?>">
-					<?php _e( 'Confirm', 'custom-post-types' ); ?>
+						title="<?php esc_attr_e( 'Confirm', 'custom-post-types' ); ?>"
+						aria-label="<?php esc_attr_e( 'Confirm', 'custom-post-types' ); ?>">
+					<?php esc_attr_e( 'Confirm', 'custom-post-types' ); ?>
 				</button>
 			</div>
 		</div>
@@ -136,7 +136,7 @@ class CPT_Field_Repeater extends CPT_Field {
 
 		foreach ( $fields as $field ) {
 			$result[ $field['key'] ] = array( 'type' => $field['type'] );
-			if ( 'repeater' == $field['type'] ) {
+			if ( 'repeater' === $field['type'] ) {
 				$result[ $field['key'] ]['fields'] = self::get_repeater_fields_map( $field['extra']['fields'] );
 			}
 		}
@@ -160,16 +160,16 @@ class CPT_Field_Repeater extends CPT_Field {
 			return $meta_value;
 		}
 
-		if ( 'extra' == $meta_key && CPT_UI_PREFIX . '_field' == $field_group['id'] ) {
+		if ( 'extra' === $meta_key && CPT_UI_PREFIX . '_field' === $field_group['id'] ) {
 			$fields     = self::get_repeater_fields_map( cpt_fields()->get_field( $meta_type )::get_extra() );
 			$meta_value = array( $meta_value );
 		}
 
 		foreach ( $meta_value as $i => $meta_group ) {
 			foreach ( $meta_group as $key => $value ) {
-				if ( 'extra' == $key && CPT_UI_PREFIX . '_field' == $field_group['id'] ) {
+				if ( 'extra' === $key && CPT_UI_PREFIX . '_field' === $field_group['id'] ) {
 					$meta_value[ $i ][ $key ] = self::sanitize_recursive( $value, $key, $meta_group['type'], $field_group, $content_type, $content_id, $fields );
-				} elseif ( 'repeater' == $fields[ $key ]['type'] ) {
+				} elseif ( 'repeater' === $fields[ $key ]['type'] ) {
 					$meta_value[ $i ][ $key ] = self::sanitize_recursive( $value, $key, 'repeater', $field_group, $content_type, $content_id, $fields[ $key ]['fields'] );
 				} else {
 					$meta_value[ $i ][ $key ] = apply_filters( 'cpt_field_sanitize', $value, $key, $fields[ $key ]['type'], $field_group, $content_type, $content_id );
@@ -177,7 +177,7 @@ class CPT_Field_Repeater extends CPT_Field {
 			}
 		}
 
-		return ( 'extra' == $meta_key && CPT_UI_PREFIX . '_field' == $field_group['id'] ) ? $meta_value[0] : $meta_value;
+		return ( 'extra' === $meta_key && CPT_UI_PREFIX . '_field' === $field_group['id'] ) ? $meta_value[0] : $meta_value;
 	}
 }
 
@@ -211,7 +211,7 @@ add_filter(
 					$field['value']           = '';
 					$field['parent']          = $parent . '[extra]';
 					$field['fields_group_id'] = $fields_group_id;
-					echo cpt_fields()->get_field_template( $field );
+					echo cpt_fields()->get_field_template( $field ); //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 				}
 
 				return ob_get_clean();
@@ -237,7 +237,7 @@ add_filter(
 			}
 		}
 
-		if ( 'repeater' == $meta_type ) {
+		if ( 'repeater' === $meta_type ) {
 			$fields     = CPT_Field_Repeater::get_repeater_fields_map( $field_group['fields'] )[ $meta_key ]['fields'];
 			$meta_value = CPT_Field_Repeater::sanitize_recursive( $meta_value, $meta_key, $meta_type, $field_group, $content_type, $content_id, $fields );
 		}

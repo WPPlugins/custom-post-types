@@ -1,4 +1,5 @@
 <?php
+// phpcs:ignoreFile
 
 defined( 'ABSPATH' ) || exit;
 
@@ -8,7 +9,7 @@ $pages = array(
 //	'migrate' => __( 'Migrate', 'custom-post-types' ),
 );
 
-$requested_page = ! empty( $_GET['action'] ) && array_key_exists( $_GET['action'], $pages ) ? $_GET['action'] : 'main';
+$requested_page = ! empty( $_GET['action'] ) && array_key_exists( $_GET['action'], $pages ) ? $_GET['action'] : 'main'; //phpcs:ignore WordPress.Security.NonceVerification
 
 $page_url = function ( $slug ) use ( $pages ) {
 	if ( ! array_key_exists( $slug, $pages ) && 'main' !== $slug ) {

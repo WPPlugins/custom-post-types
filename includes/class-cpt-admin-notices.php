@@ -116,10 +116,10 @@ final class CPT_Admin_Notices extends CPT_Component {
 			function () use ( $class, $message, $notice_buttons, $title ) {
 				printf(
 					'<div class="%s">%s<div class="message">%s</div>%s</div>',
-					$class,
-					$title,
+					esc_html( $class ),
+					$title, //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 					wp_kses_post( $message ),
-					! empty( $notice_buttons ) ? '<p class="actions">' . implode( '', $notice_buttons ) . '</p>' : ''
+					! empty( $notice_buttons ) ? '<p class="actions">' . implode( '', $notice_buttons ) . '</p>' : '' //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 				);
 			}
 		);

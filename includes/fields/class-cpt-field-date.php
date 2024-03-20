@@ -69,7 +69,7 @@ class CPT_Field_Date extends CPT_Field {
 			return;
 		}
 		$config_format = get_option( 'date_format' );
-		return ! empty( $config_format ) ? date( $config_format, strtotime( $meta_value ) ) : $meta_value;
+		return ! empty( $config_format ) ? date( $config_format, strtotime( $meta_value ) ) : $meta_value; //phpcs:ignore WordPress.DateTime.RestrictedFunctions.date_date
 	}
 }
 

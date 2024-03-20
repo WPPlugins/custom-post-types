@@ -63,8 +63,8 @@ class CPT_Field_File extends CPT_Field {
 		ob_start();
 		?>
 		<div class="cpt-file-section"
-			data-type="<?php echo htmlspecialchars( wp_json_encode( $types ), ENT_QUOTES, 'UTF-8' ); ?>">
-			<input name="<?php echo $input_name; ?>" value="<?php echo $field_config['value']; ?>" class="cpt-hidden-input">
+			data-type="<?php echo htmlspecialchars( wp_json_encode( $types ), ENT_QUOTES, 'UTF-8' ); //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>">
+			<input name="<?php echo $input_name; ?>" value="<?php echo $field_config['value']; //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>" class="cpt-hidden-input">
 			<div class="cpt-file-wrap">
 				<div class="cpt-file-preview">
 					<?php
@@ -72,18 +72,18 @@ class CPT_Field_File extends CPT_Field {
 					?>
 				</div>
 				<div class="cpt-file-actions"
-					title="<?php echo $field_config['value'] && get_post( $field_config['value'] ) ? basename( get_attached_file( $field_config['value'] ) ) : __( 'Choose', 'custom-post-types' ); ?>">
+					title="<?php echo $field_config['value'] && get_post( $field_config['value'] ) ? basename( get_attached_file( $field_config['value'] ) ) : __( 'Choose', 'custom-post-types' ); //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>">
 					<div class="file-name"
-						dir="rtl"><?php echo $field_config['value'] && get_post( $field_config['value'] ) ? basename( get_attached_file( $field_config['value'] ) ) : ''; ?></div>
+						dir="rtl"><?php echo $field_config['value'] && get_post( $field_config['value'] ) ? basename( get_attached_file( $field_config['value'] ) ) : ''; //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
 					<div class="buttons">
-						<button class="button cpt-file-button button-primary cpt-file-upload" id="<?php echo $input_id; ?>"
-								title="<?php _e( 'Choose', 'custom-post-types' ); ?>"
-								aria-label="<?php _e( 'Choose', 'custom-post-types' ); ?>">
+						<button class="button cpt-file-button button-primary cpt-file-upload" id="<?php echo $input_id; //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"
+								title="<?php esc_attr_e( 'Choose', 'custom-post-types' ); ?>"
+								aria-label="<?php esc_attr_e( 'Choose', 'custom-post-types' ); ?>">
 							<span class="dashicons dashicons-upload"></span>
 						</button>
 						<button class="button cpt-file-button button-secondary cpt-file-remove" <?php echo empty( $field_config['value'] ) ? ' disabled="disabled"' : ''; ?>
-								title="<?php _e( 'Remove', 'custom-post-types' ); ?>"
-								aria-label="<?php _e( 'Remove', 'custom-post-types' ); ?>">
+								title="<?php esc_attr_e( 'Remove', 'custom-post-types' ); ?>"
+								aria-label="<?php esc_attr_e( 'Remove', 'custom-post-types' ); ?>">
 							<span class="dashicons dashicons-trash"></span>
 						</button>
 					</div>

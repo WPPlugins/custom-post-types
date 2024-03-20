@@ -78,7 +78,7 @@ final class CPT_Post_Types extends CPT_Component {
 			return;
 		}
 		global $pagenow;
-		if ( 'edit.php' == $pagenow && isset( $_GET['post_type'] ) && $_GET['post_type'] == $post_type ) { //phpcs:ignore Universal.Operators.StrictComparisons
+		if ( 'edit.php' == $pagenow && isset( $_GET['post_type'] ) && $_GET['post_type'] == $post_type ) { //phpcs:ignore Universal.Operators.StrictComparisons, WordPress.Security.NonceVerification
 			add_filter(
 				'manage_posts_columns',
 				function ( $post_columns ) use ( $columns ) {

@@ -20,12 +20,12 @@ final class CPT_Admin_Pages extends CPT_Component {
 	private function render_callback( $id, $title, $content = false ) {
 		?>
 		<div class="wrap cpt-admin-page">
-			<h1 class="cpt-admin-page-title"><?php echo $title; ?></h1>
+			<h1 class="cpt-admin-page-title"><?php echo esc_html( $title ); ?></h1>
 			<?php
 			if ( ! empty( $content ) ) {
 				printf(
 					'<div class="cpt-admin-page-content">%s</div>',
-					'tools' == $id ? $content : apply_filters( 'the_content', $content ) //phpcs:ignore Universal.Operators.StrictComparisons
+					'tools' === $id ? $content : apply_filters( 'the_content', $content ) //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 				);
 			}
 			ob_start();
@@ -35,7 +35,7 @@ final class CPT_Admin_Pages extends CPT_Component {
 				?>
 				<form method="post" action="options.php" novalidate="novalidate">
 					<?php settings_fields( $id ); ?>
-					<?php echo $fields; ?>
+					<?php echo $fields; //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
 					<?php submit_button(); ?>
 				</form>
 			<?php } ?>

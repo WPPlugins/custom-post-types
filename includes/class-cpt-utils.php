@@ -233,8 +233,8 @@ final class CPT_Utils {
 		if (
 			defined( 'REST_REQUEST' ) &&
 			REST_REQUEST ||
-			isset( $_GET['rest_route'] ) &&
-			0 === strpos( trim( $_GET['rest_route'], '\\/' ), $prefix )
+			isset( $_GET['rest_route'] ) && //phpcs:ignore WordPress.Security.NonceVerification
+			0 === strpos( trim( $_GET['rest_route'], '\\/' ), $prefix ) //phpcs:ignore WordPress.Security.NonceVerification
 		) {
 			return true;
 		}
@@ -328,7 +328,7 @@ final class CPT_Utils {
 			array(
 				'posts_per_page' => -1,
 				'post_type'      => CPT_UI_PREFIX . '_field',
-				'meta_query'     => array(
+				'meta_query'     => array( //phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_query
 					array(
 						'key'     => 'supports',
 						'value'   => $support,

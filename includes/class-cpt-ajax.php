@@ -22,7 +22,7 @@ final class CPT_Ajax extends CPT_Component {
 					if ( empty( $_SERVER['REQUEST_METHOD'] ) ) {
 						wp_send_json_error();
 					}
-					$data  = $_SERVER['REQUEST_METHOD'] === 'POST' ? $_POST : $_GET;
+					$data  = 'POST' === $_SERVER['REQUEST_METHOD'] ? $_POST : $_GET; //phpcs:ignore WordPress.Security.NonceVerification
 					$nonce = ! empty( $data['nonce'] ) && wp_verify_nonce( $data['nonce'], CPT_NONCE_KEY );
 					if ( ! $nonce ) {
 						wp_send_json_error();

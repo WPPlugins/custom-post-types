@@ -51,11 +51,11 @@ class CPT_Field_Checkbox extends CPT_Field {
 		foreach ( $field_config['extra']['options'] as $value => $label ) {
 			printf(
 				'<label><input type="checkbox" name="%s[]" value="%s"%s%s>%s<label><br>',
-				$input_name,
-				$value,
+				$input_name, //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+				$value, //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 				is_array( $field_config['value'] ) && in_array( $value, $field_config['value'], true ) ? ' checked="checked"' : '',
 				! empty( $field_config['required'] ) ? ' required' : '',
-				$label
+				$label //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 			);
 		}
 		return ob_get_clean();

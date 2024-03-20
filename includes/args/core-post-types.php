@@ -26,7 +26,7 @@ $default_args = array(
 	'has_archive'         => false,
 	'hierarchical'        => false,
 	'supports'            => array( '' ),
-	'menu_icon'           => 'data:image/svg+xml;base64,' . base64_encode( file_get_contents( CPT_PATH . 'assets/dashboard-icon.svg' ) ),
+	'menu_icon'           => 'data:image/svg+xml;base64,' . base64_encode( wp_remote_retrieve_body( wp_remote_get( CPT_URL . '/assets/dashboard-icon.svg' ) ) ),
 	'can_export'          => false,
 );
 // Create/edit new post type
@@ -77,9 +77,9 @@ $args[] = array(
 				}
 				printf(
 					'<a href="%s" title="%s">%s</a>',
-					admin_url( 'edit.php?post_type=' . $key ),
-					__( 'View', 'custom-post-types' ),
-					wp_count_posts( $key )->publish
+					esc_attr( admin_url( 'edit.php?post_type=' . $key ) ),
+					esc_attr__( 'View', 'custom-post-types' ),
+					wp_count_posts( $key )->publish //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 				);
 			},
 		),
@@ -134,9 +134,9 @@ $args[] = array(
 				}
 				printf(
 					'<a href="%s" title="%s">%s</a>',
-					admin_url( 'edit-tags.php?taxonomy=' . $key ),
-					__( 'View', 'custom-post-types' ),
-					wp_count_terms( array( 'taxonomy' => $key ) )
+					esc_attr( admin_url( 'edit-tags.php?taxonomy=' . $key ) ),
+					esc_html__( 'View', 'custom-post-types' ),
+					wp_count_terms( array( 'taxonomy' => $key ) ) //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 				);
 			},
 		),
@@ -159,7 +159,7 @@ $args[] = array(
 						get_post_type_object( $post_type )->labels->name
 					);
 				}
-				echo implode( ', ', $output );
+				echo implode( ', ', $output ); //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 			},
 		),
 		'date'       => array(),
@@ -321,7 +321,7 @@ $args[] = array(
 							break;
 					}
 				}
-				echo implode( ', ', $output );
+				echo implode( ', ', $output ); //phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 			},
 		),
 		'date'          => array(),
