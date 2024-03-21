@@ -7,7 +7,7 @@ Author: TotalPress.org
 Author URI: https://totalpress.org/?utm_source=wp-dashboard&utm_medium=installed-plugin&utm_campaign=custom-post-types
 Text Domain: custom-post-types
 Domain Path: /languages/
-Version: 5.0.3
+Version: 5.0.4
 */
 
 defined( 'ABSPATH' ) || exit;
@@ -24,6 +24,12 @@ require_once dirname( CPT_PLUGIN_FILE ) . '/includes/functions.php';
 try {
 	cpt_core();
 } catch ( \Exception | \Throwable $e ) {
-	cpt_ui()->send_feedback( wp_json_encode( $e->getTrace() ) );
+	$feedback      = array(
+		'message' => $e->getMessage(),
+		'trace'   => $e->getTrace(),
+	);
+	$feedback_json = wp_json_encode( $feedback, JSON_UNESCAPED_SLASHES );
+	$feedback_json = str_replace( ABSPATH, '*/', $feedback_json );
+	cpt_ui()->send_feedback( $feedback_json );
 	throw $e;
 }

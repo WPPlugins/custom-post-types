@@ -4,7 +4,7 @@ Tags: cpt, custom post types, custom fields, custom templates, custom taxonomies
 Donate link: https://totalpress.org/donate?utm_source=wordpress_org&utm_medium=plugin_page&utm_campaign=custom_post_types
 Requires at least: 4.0
 Tested up to: 6.4
-Stable tag: 5.0.3
+Stable tag: 5.0.4
 Requires PHP: 5.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -187,6 +187,9 @@ Now on the "Plugins" section of your WordPress dashboard you can see the "Custom
 
 == Changelog ==
 
+= 5.0.4 - 2024-03-21 =
+* FIX: improve plugin bug feedback;
+
 = 5.0.3 - 2024-03-20 =
 * FIX: improve plugin bug feedback;
 
@@ -240,294 +243,21 @@ Now on the "Plugins" section of your WordPress dashboard you can see the "Custom
 * Add translation template;
 
 = 4.0.7 - 2023-07-30 =
-* Activation/deactivation actions
+* Activation/deactivation actions;
 
 = 4.0.6 - 2023-07-28 =
-* Performance improvments
+* Performance improvments;
 
 = 4.0.5 - 2023-06-30 =
-* Check if attachment.sizes.thumbnail.url exists on file field (@dealespaloit)
+* Check if attachment.sizes.thumbnail.url exists on file field (@dealespaloit);
 
 = 4.0.4 - 2023-06-12 =
-* Fix file field styles inside repeater field (@dealespaloit)
-* Prevent multiple type filter on field output
-* Post rel / Tax rel output aria-label
-
-= 4.0.3 =
-* Details on registration contents error notices
-* Api functions
-
-= 4.0.2 =
-* Support for SEO plugin (thanks to @jitka88)
-
-= 4.0.1 =
-* Add shortcodes for term and option fields
-
-= 4.0.0 =
-* New major release
-
-= 3.1.2 =
-* Announcement of version 4.x.x
-
-= 3.1.0 =
-* Add terms shortcodes to ajax loader after custom template post type changes;
-* Add users field groups support;
-* Add taxonomies field groups support;
-* Add options page field groups support;
-
-= 3.0.15 =
-* Restore UTM url params;
-
-= 3.0.14 =
-* Fixed wp-admin notices bug;
-
-= 3.0.12 =
-* Fixed $ is not a function;
-* Up to wp 6.0;
-
-= 3.0.11 =
-* Fix multiple select bug;
-* Add parent name to post/term relation field;
-
-= 3.0.10 =
-* Add autoresize option to WYSIWYG editor field type
-* Remove placeholder option from WYSIWYG editor field type
-* Add post-id field to shortocdes
-
-= 3.0.9 =
-* Fixed required fields (thanks to @kubilaytuglu)
-
-= 3.0.8 =
-* Use core TinyMCE for wysiwyg field type
-* Restore php 5.6 compatibility (thanks to @mr.fye)
-
-= 3.0.7 =
-* Fixed repeater bug on field config
-
-= 3.0.6 =
-* Fixed lodash bug (media & customizer screen)
-
-= 3.0.5 =
-* Remove plugin assets from customizer screen
-
-= 3.0.4 =
-* Compatibility for old PHP
-
-= 3.0.3 =
-* Fixed bug in title and count when deleting management content
-* Fixed jQuery bug
-
-= 3.0.2 =
-* Customize the permalink base of cpt and taxs
-
-= 3.0.1 =
-* New release of the plugin that introduces many changes
-
-= 2.1.19 =
-* Add hierarchical args for custom taxonomies registration.
-* Add custom-fields supports args for custom post types registration.
-
-= 2.1.18 =
-* Add Pointfinder compatibility.
-
-= 2.1.17 =
-* Fix: Add automatic flush rewrite rules for new registered cpt.
-
-= 2.1.16 =
-* Fix “The link you followed has expired.” advice when close the support banner.
-
-= 2.1.15 =
-* Remove "Fantastic plugins notices".
-* Improve plugin notices logic.
-* Test up WP 5.6.
-
-= 2.1.14 =
-* Fix rewrite rules for created elements.
-* Rename some labels.
-* Improve notices feature.
-
-= 2.1.13 =
-* Fix double field options (special thanks to @megalux).
-
-= 2.1.12 =
-* Fix double field options (special thanks to @megalux).
-
-= 2.1.11 =
-* Add author supports for created post types (thanks to @athifroihan).
-
-= 2.1.10 =
-* Fix bug when try to save empty meta value (special thanks to @megalux).
-
-= 2.1.9 =
-* Fix bug for required input when edit field groups.
-
-= 2.1.8 =
-* Fix bug on checkbox field type (at least one value is required in the field options).
-
-= 2.1.7 =
-* Add "textarea (no editor)" field type.
-
-= 2.1.6 =
-* Add "textarea + TinyMCE" field type. (REMOVED)
-
-= 2.1.5 =
-* Fix developer website links.
-
-= 2.1.4 =
-* Add Kadence WP themes compatibility.
-
-= 2.1.3 =
-* Fix capabilities bug for custom field (thanks to @orp7).
-
-= 2.1.2 =
-* Add Aardvark compatibility.
-* Add Hueman compatibility.
-
-= 2.1.1 =
-* Add Flatsome compatibility.
-
-= 2.1.0 =
-* Fix OceanWP compatibility.
-
-= 2.0.9 =
-* Add BuddyBoss compatibility.
-
-= 2.0.8 =
-* Add Enfold compatibility.
-
-= 2.0.7 =
-* Fix PRO bugs.
-
-= 2.0.6 =
-* Add X theme themes compatibility.
-
-= 2.0.5 =
-* Fix some bugs.
-* Add qaengine & secretum themes compatibility.
-
-= 2.0.4 =
-* Fix some bugs.
-* Add checkbox list field type.
-
-= 2.0.3 =
-* Fix some bugs.
-
-= 2.0.2 =
-* Fix some bugs.
-
-= 2.0.1 =
-* Add sanitize function to content id value.
-
-= 2.0.0 =
-* Add API support.
-* New UI.
-* Add id field for custom content.
-* Move metadata from child array to unique metadata.
-
-= 1.3.7 =
-* Fix hierarchical bug for cpt (thanks to @llis).
-
-= 1.3.6 =
-* Fix child themes bug (thanks to @ecoist).
-
-= 1.3.5 =
-* Update template core functions.
-
-= 1.3.4 =
-* Add while(){} theme compatibility for custom templates.
-
-= 1.3.3 =
-* Add OceanWP theme compatibility for custom templates.
-
-= 1.3.2 =
-* Add do_shortcode() for custom field "content".
-
-= 1.3.1 =
-* Add "Advanced views" for tax customizations.
-
-= 1.3.0 =
-* Added custom field: "Relationship between posts".
-* Customized templates also for "Articles" and "Pages".
-* Custom fields management optimization.
-
-= 1.2.7 =
-* Add custom fields block for Gutenberg.
-
-= 1.2.6 =
-* Add Blocksy theme compatibility for custom templates and fixes same bugs.
-
-= 1.2.5 =
-* Enable builder for template, fixed custom template core, fixed admin notices for template.
-
-= 1.2.4 =
-* Enabled single post taxonomies metabox for Gutenberg.
-
-= 1.2.3 =
-* Enabled Gutenberg for custom templates.
-
-= 1.2.2 =
-* Fix date/time output format like general options, add show_in_rest support for gutenberg.
-
-= 1.2.1 =
-* Add "Advanced views" for advanced customizations.
-
-= 1.2.0 =
-* Add Astra theme compatibility for custom templates.
-
-= 1.1.2 =
-* The custom templates functionality has been extended to 70% of the themes.
-
-= 1.1.1 =
-* fix custom templates bugs.
-
-= 1.1.0 =
-* BETA. Add custom templates compatibility only for AVADA theme.
-
-= 1.0.6 =
-* Text corrections.
-
-= 1.0.5 =
-* Fixed some bugs.
-
-= 1.0.4 =
-* Fixed a javascript bug when multiple upload file input are in same post type create/edit page.
-
-= 1.0.3 =
-* Fixed some bugs.
-
-= 1.0.2 =
-* Fixed some bugs.
-* Add php dev functions.
-* Update readme.txt of the plugin.
-
-= 1.0.1 =
-* Introduce file fields.
-* Fixed some bugs.
-* Update readme.txt of the plugin.
-
-= 1.0.0 =
-* Introduce fields manager.
-* Fixed some bugs.
-* Update readme.txt of the plugin.
-
-= 0.2.0 =
-* First stable version.
-* Fixed some bugs.
-* Added columns to the dashboard.
-* Fixed the sanitizes function for post types and taxonomies names.
-* Update readme.txt of the plugin.
-
-= 0.1.3 =
-* Fix bugs and add modal for support us.
-
-= 0.1.2 =
-* Fix load_plugin_textdomain and add Italian lang (Language and Bug).
-
-= 0.1.1 =
-* First fix (Language and Bug).
-
-= 0.1.0 =
-* Improve ux.
+* Fix file field styles inside repeater field (@dealespaloit);
+* Prevent multiple type filter on field output;
+* Post rel / Tax rel output aria-label;
+
+= Previous versions changelog =
+* Refer to v5.0.0 readme.txt (https://downloads.wordpress.org/plugin/custom-post-types.5.0.0.zip);
 
 == Frequently Asked Questions ==
 
