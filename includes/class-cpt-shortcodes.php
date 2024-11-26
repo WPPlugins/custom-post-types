@@ -11,6 +11,10 @@ final class CPT_Shortcodes extends CPT_Component {
 		add_shortcode( 'cpt-terms', array( $this, 'get_post_terms' ) );
 		add_shortcode( 'cpt-term-field', array( $this, 'get_term_field' ) );
 		add_shortcode( 'cpt-option-field', array( $this, 'get_option_field' ) );
+
+		add_filter( 'cpt_shortcode_field_output', array( $this, 'sanitize_shortcode_output' ) );
+		add_filter( 'cpt_shortcode_term_field_output', array( $this, 'sanitize_shortcode_output' ) );
+		add_filter( 'cpt_shortcode_option_field_output', array( $this, 'sanitize_shortcode_output' ) );
 	}
 
 	/**
@@ -118,5 +122,14 @@ final class CPT_Shortcodes extends CPT_Component {
 		}
 		$output = cpt_get_option_meta( $a['key'], $a['option-id'], $a['output-filter'] );
 		return apply_filters( 'cpt_shortcode_option_field_output', $output, $a );
+	}
+
+	/**
+	 * @param $output
+	 *
+	 * @return mixed|string|null
+	 */
+	public function sanitize_shortcode_output( $output ) {
+		return wp_kses_post( $output );
 	}
 }
