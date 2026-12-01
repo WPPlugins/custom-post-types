@@ -1,0 +1,2588 @@
+# Copyright (C) 2026 TotalPress.org
+# This file is distributed under the same license as the Custom post types plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Custom post types 6.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/free\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01T10:38:43+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: custom-post-types\n"
+
+#. Plugin Name of the plugin
+#: custom-post-types.php
+msgid "Custom post types"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: custom-post-types.php
+msgid "https://totalpress.org/plugins/custom-post-types?utm_source=wp-dashboard&utm_medium=installed-plugin&utm_campaign=custom-post-types"
+msgstr ""
+
+#. Description of the plugin
+#: custom-post-types.php
+msgid "Create / manage custom post types, custom taxonomies, custom admin pages, custom fields and custom templates easily, directly from the WordPress dashboard without writing code."
+msgstr ""
+
+#. Author of the plugin
+#: custom-post-types.php
+msgid "TotalPress.org"
+msgstr ""
+
+#. Author URI of the plugin
+#: custom-post-types.php
+msgid "https://totalpress.org/?utm_source=wp-dashboard&utm_medium=installed-plugin&utm_campaign=custom-post-types"
+msgstr ""
+
+#: includes/args/core-admin-pages-pro.php:11
+msgid "Templates"
+msgstr ""
+
+#: includes/args/core-admin-pages-pro.php:21
+#: src/Utils.php:171
+msgid "Admin pages"
+msgstr ""
+
+#: includes/args/core-admin-pages-pro.php:31
+msgid "Admin notices"
+msgstr ""
+
+#: includes/args/core-admin-pages.php:16
+msgid "Tools & Infos"
+msgstr ""
+
+#: includes/args/core-post-types.php:28
+#: includes/args/core-post-types.php:32
+#: includes/args/core-post-types.php:34
+#: src/Fields/PostRel.php:39
+#: src/Importer.php:85
+#: src/Utils.php:159
+msgid "Post type"
+msgstr ""
+
+#: includes/args/core-post-types.php:29
+msgid "Post types"
+msgstr ""
+
+#: includes/args/core-post-types.php:31
+msgctxt "Dashboard menu"
+msgid "Custom post types"
+msgstr ""
+
+#: includes/args/core-post-types.php:33
+msgid "Extend / Manage"
+msgstr ""
+
+#: includes/args/core-post-types.php:35
+msgid "Add post type"
+msgstr ""
+
+#: includes/args/core-post-types.php:36
+msgid "Add new post type"
+msgstr ""
+
+#: includes/args/core-post-types.php:37
+msgid "New post type"
+msgstr ""
+
+#: includes/args/core-post-types.php:38
+msgid "Edit post type"
+msgstr ""
+
+#: includes/args/core-post-types.php:39
+msgid "View post type"
+msgstr ""
+
+#: includes/args/core-post-types.php:40
+#: src/Ui.php:194
+#: src/Ui.php:195
+msgid "Post type updated"
+msgstr ""
+
+#: includes/args/core-post-types.php:41
+msgctxt "Dashboard menu"
+msgid "Post types"
+msgstr ""
+
+#: includes/args/core-post-types.php:42
+msgid "Search post type"
+msgstr ""
+
+#: includes/args/core-post-types.php:43
+msgid "No post type available."
+msgstr ""
+
+#: includes/args/core-post-types.php:44
+msgid "No post type in the trash."
+msgstr ""
+
+#: includes/args/core-post-types.php:49
+msgid "Create and manage custom post types."
+msgstr ""
+
+#: includes/args/core-post-types.php:55
+#: includes/args/core-post-types.php:112
+#: includes/args/fields-post-type.php:37
+#: includes/args/fields-taxonomy.php:37
+msgid "Plural"
+msgstr ""
+
+#: includes/args/core-post-types.php:58
+#: includes/args/core-post-types.php:115
+#: includes/args/core-post-types.php:195
+#: includes/args/fields-field-group.php:20
+#: includes/args/fields-post-type.php:53
+#: includes/args/fields-taxonomy.php:53
+#: includes/templates/page-migrate.php:128
+msgid "ID"
+msgstr ""
+
+#: includes/args/core-post-types.php:64
+#: includes/args/core-post-types.php:121
+msgid "Count"
+msgstr ""
+
+#: includes/args/core-post-types.php:74
+#: includes/args/core-post-types.php:131
+#: includes/args/core-post-types.php:151
+#: includes/args/core-post-types.php:251
+#: includes/args/core-post-types.php:261
+#: includes/args/core-post-types.php:272
+#: includes/args/core-post-types.php:280
+#: includes/args/core-post-types.php:288
+#: includes/args/core-post-types.php:296
+#: includes/args/core-post-types.php:309
+msgid "View"
+msgstr ""
+
+#: includes/args/core-post-types.php:85
+#: includes/args/core-post-types.php:89
+#: includes/args/core-post-types.php:90
+#: includes/args/core-post-types.php:91
+#: src/Fields/TaxRel.php:39
+#: src/Importer.php:86
+msgid "Taxonomy"
+msgstr ""
+
+#: includes/args/core-post-types.php:86
+#: includes/args/core-post-types.php:98
+#: src/Utils.php:165
+msgid "Taxonomies"
+msgstr ""
+
+#: includes/args/core-post-types.php:88
+msgid "Custom taxonomies"
+msgstr ""
+
+#: includes/args/core-post-types.php:92
+msgid "Add taxonomy"
+msgstr ""
+
+#: includes/args/core-post-types.php:93
+msgid "Add new taxonomy"
+msgstr ""
+
+#: includes/args/core-post-types.php:94
+msgid "New taxonomy"
+msgstr ""
+
+#: includes/args/core-post-types.php:95
+msgid "Edit taxonomy"
+msgstr ""
+
+#: includes/args/core-post-types.php:96
+msgid "View taxonomy"
+msgstr ""
+
+#: includes/args/core-post-types.php:97
+#: src/Ui.php:203
+#: src/Ui.php:204
+msgid "Taxonomy updated"
+msgstr ""
+
+#: includes/args/core-post-types.php:99
+msgid "Search taxonomy"
+msgstr ""
+
+#: includes/args/core-post-types.php:100
+msgid "No taxonomy available."
+msgstr ""
+
+#: includes/args/core-post-types.php:101
+msgid "No taxonomy in the trash."
+msgstr ""
+
+#: includes/args/core-post-types.php:106
+msgid "Create and manage custom taxonomies."
+msgstr ""
+
+#: includes/args/core-post-types.php:137
+#: includes/args/core-post-types.php:229
+#: includes/args/fields-field-group.php:74
+#: includes/args/fields-taxonomy.php:85
+msgid "Assignment"
+msgstr ""
+
+#: includes/args/core-post-types.php:164
+#: includes/args/core-post-types.php:168
+#: includes/args/core-post-types.php:169
+#: includes/args/core-post-types.php:170
+#: src/Importer.php:87
+msgid "Field group"
+msgstr ""
+
+#: includes/args/core-post-types.php:165
+#: includes/args/core-post-types.php:177
+msgid "Field groups"
+msgstr ""
+
+#: includes/args/core-post-types.php:167
+msgid "Custom field groups"
+msgstr ""
+
+#: includes/args/core-post-types.php:171
+msgid "Add field group"
+msgstr ""
+
+#: includes/args/core-post-types.php:172
+msgid "Add new field group"
+msgstr ""
+
+#: includes/args/core-post-types.php:173
+msgid "New field group"
+msgstr ""
+
+#: includes/args/core-post-types.php:174
+msgid "Edit field group"
+msgstr ""
+
+#: includes/args/core-post-types.php:175
+msgid "View field group"
+msgstr ""
+
+#: includes/args/core-post-types.php:176
+#: src/Ui.php:212
+#: src/Ui.php:213
+msgid "Field group updated"
+msgstr ""
+
+#: includes/args/core-post-types.php:178
+msgid "Search field group"
+msgstr ""
+
+#: includes/args/core-post-types.php:179
+msgid "No field group available."
+msgstr ""
+
+#: includes/args/core-post-types.php:180
+msgid "No field group in the trash."
+msgstr ""
+
+#: includes/args/core-post-types.php:185
+msgid "Create and manage custom field groups."
+msgstr ""
+
+#: includes/args/core-post-types.php:192
+#: includes/templates/page-migrate.php:126
+msgid "Name"
+msgstr ""
+
+#: includes/args/core-post-types.php:201
+msgid "Fields"
+msgstr ""
+
+#: includes/args/core-post-types.php:217
+#: includes/args/fields-field-group.php:36
+msgid "Position"
+msgstr ""
+
+#: includes/args/core-post-types.php:220
+#: includes/args/core-post-types.php:221
+#: includes/args/fields-field-group.php:41
+#: includes/args/fields-field-group.php:44
+msgid "NORMAL"
+msgstr ""
+
+#: includes/args/core-post-types.php:222
+#: includes/args/fields-field-group.php:45
+msgid "SIDEBAR"
+msgstr ""
+
+#: includes/args/core-post-types.php:223
+#: includes/args/fields-field-group.php:46
+msgid "ADVANCED"
+msgstr ""
+
+#: includes/args/fields-field-group.php:7
+msgid "Field group settings"
+msgstr ""
+
+#: includes/args/fields-field-group.php:21
+msgid "Field group ID."
+msgstr ""
+
+#: includes/args/fields-field-group.php:25
+msgid "ex: custom-options"
+msgstr ""
+
+#: includes/args/fields-field-group.php:37
+msgid "If set to \"NORMAL\" it will be shown at the bottom of the central column, if \"SIDEBAR\" it will be shown in the sidebar."
+msgstr ""
+
+#: includes/args/fields-field-group.php:41
+#: includes/args/fields-field-group.php:44
+#: includes/args/fields-repeater.php:107
+#: includes/args/fields-repeater.php:110
+#: src/Fields/File.php:34
+#: src/Fields/File.php:37
+#: src/Fields/PostRel.php:44
+#: src/Fields/TaxRel.php:44
+#: src/Utils.php:656
+msgid "Default"
+msgstr ""
+
+#: includes/args/fields-field-group.php:58
+msgid "Order"
+msgstr ""
+
+#: includes/args/fields-field-group.php:59
+msgid "Field groups with a lower order will appear first"
+msgstr ""
+
+#: includes/args/fields-field-group.php:63
+msgid "ex: 10"
+msgstr ""
+
+#: includes/args/fields-field-group.php:75
+msgid "Choose for which CONTENT TYPE use this field group."
+msgstr ""
+
+#: includes/args/fields-field-group.php:91
+#: includes/args/fields-post-type.php:137
+#: includes/args/fields-taxonomy.php:109
+msgid "Administrators only"
+msgstr ""
+
+#: includes/args/fields-field-group.php:92
+#: includes/args/fields-post-type.php:138
+#: includes/args/fields-taxonomy.php:110
+msgid "If set to \"YES\" only the administrators can create / modify these contents, if \"NO\" all the roles with the minimum capacity of \"edit_posts\"."
+msgstr ""
+
+#: includes/args/fields-field-group.php:96
+#: includes/args/fields-post-type.php:163
+msgid "Show in rest"
+msgstr ""
+
+#: includes/args/fields-field-group.php:97
+msgid "If set to \"YES\" and the assigned content type is supported by REST API the meta values will be added to the response."
+msgstr ""
+
+#: includes/args/fields-post-type.php:7
+msgid "Post type settings"
+msgstr ""
+
+#: includes/args/fields-post-type.php:21
+#: includes/args/fields-taxonomy.php:21
+msgid "Singular"
+msgstr ""
+
+#: includes/args/fields-post-type.php:22
+#: includes/args/fields-taxonomy.php:22
+msgid "Singular name."
+msgstr ""
+
+#: includes/args/fields-post-type.php:26
+msgid "ex: Product"
+msgstr ""
+
+#: includes/args/fields-post-type.php:38
+#: includes/args/fields-taxonomy.php:38
+msgid "Plural name."
+msgstr ""
+
+#: includes/args/fields-post-type.php:42
+msgid "ex: Products"
+msgstr ""
+
+#: includes/args/fields-post-type.php:54
+msgid "Post type ID."
+msgstr ""
+
+#: includes/args/fields-post-type.php:58
+msgid "ex: products"
+msgstr ""
+
+#: includes/args/fields-post-type.php:69
+#: includes/args/fields-taxonomy.php:69
+msgid "Slug"
+msgstr ""
+
+#: includes/args/fields-post-type.php:70
+msgid "Permalink base for posts (if empty, plural is used)."
+msgstr ""
+
+#: includes/args/fields-post-type.php:74
+msgid "ex: product"
+msgstr ""
+
+#: includes/args/fields-post-type.php:85
+msgid "Supports"
+msgstr ""
+
+#: includes/args/fields-post-type.php:86
+msgid "Set the available components when editing a post."
+msgstr ""
+
+#: includes/args/fields-post-type.php:92
+msgid "Title"
+msgstr ""
+
+#: includes/args/fields-post-type.php:93
+msgid "Editor"
+msgstr ""
+
+#: includes/args/fields-post-type.php:94
+msgid "Comments"
+msgstr ""
+
+#: includes/args/fields-post-type.php:95
+msgid "Revisions"
+msgstr ""
+
+#: includes/args/fields-post-type.php:96
+msgid "Trackbacks"
+msgstr ""
+
+#: includes/args/fields-post-type.php:97
+msgid "Author"
+msgstr ""
+
+#: includes/args/fields-post-type.php:98
+msgid "Excerpt"
+msgstr ""
+
+#: includes/args/fields-post-type.php:99
+msgid "Page attributes"
+msgstr ""
+
+#: includes/args/fields-post-type.php:100
+msgid "Thumbnail"
+msgstr ""
+
+#: includes/args/fields-post-type.php:101
+msgid "Custom fields"
+msgstr ""
+
+#: includes/args/fields-post-type.php:102
+msgid "Post formats"
+msgstr ""
+
+#: includes/args/fields-post-type.php:114
+msgid "Menu icon"
+msgstr ""
+
+#: includes/args/fields-post-type.php:115
+msgid "Url to the icon, base64-encoded SVG using a data URI, name of a <a href=\"https://developer.wordpress.org/resource/dashicons\" target=\"_blank\" rel=\"nofolow\">Dashicons</a> e.g. 'dashicons-chart-pie'."
+msgstr ""
+
+#: includes/args/fields-post-type.php:119
+msgid "dashicons-tag"
+msgstr ""
+
+#: includes/args/fields-post-type.php:130
+#: includes/args/fields-taxonomy.php:102
+msgid "Public"
+msgstr ""
+
+#: includes/args/fields-post-type.php:131
+msgid "If set to \"YES\" it will be shown in the frontend and will have a permalink and a single template."
+msgstr ""
+
+#: includes/args/fields-post-type.php:142
+#: includes/args/fields-taxonomy.php:114
+msgid "Hierarchical"
+msgstr ""
+
+#: includes/args/fields-post-type.php:143
+msgid "If set to \"YES\" it will be possible to set a parent POST TYPE (as for pages)."
+msgstr ""
+
+#: includes/args/fields-post-type.php:149
+msgid "Has archive"
+msgstr ""
+
+#: includes/args/fields-post-type.php:150
+msgid "If set to \"YES\" the url of the post type archive will be reachable."
+msgstr ""
+
+#: includes/args/fields-post-type.php:156
+msgid "Exclude from search"
+msgstr ""
+
+#: includes/args/fields-post-type.php:157
+msgid "If set to \"YES\" these posts will be excluded from the search results."
+msgstr ""
+
+#: includes/args/fields-post-type.php:164
+msgid "If set to \"YES\" API endpoints will be available (required for Gutenberg and other builders)."
+msgstr ""
+
+#: includes/args/fields-post-type.php:171
+#: includes/args/fields-taxonomy.php:122
+msgid "Add new item"
+msgstr ""
+
+#: includes/args/fields-post-type.php:172
+#: includes/args/fields-taxonomy.php:123
+msgid "The add new item text."
+msgstr ""
+
+#: includes/args/fields-post-type.php:176
+msgid "ex: Add new product"
+msgstr ""
+
+#: includes/args/fields-post-type.php:187
+#: includes/args/fields-taxonomy.php:138
+msgid "Edit item"
+msgstr ""
+
+#: includes/args/fields-post-type.php:188
+#: includes/args/fields-taxonomy.php:139
+msgid "The edit item text."
+msgstr ""
+
+#: includes/args/fields-post-type.php:192
+msgid "ex: Edit product"
+msgstr ""
+
+#: includes/args/fields-post-type.php:203
+msgid "New item"
+msgstr ""
+
+#: includes/args/fields-post-type.php:204
+msgid "The new item text."
+msgstr ""
+
+#: includes/args/fields-post-type.php:208
+msgid "ex: New product"
+msgstr ""
+
+#: includes/args/fields-post-type.php:219
+#: includes/args/fields-taxonomy.php:170
+msgid "View item"
+msgstr ""
+
+#: includes/args/fields-post-type.php:220
+#: includes/args/fields-taxonomy.php:171
+msgid "The view item text."
+msgstr ""
+
+#: includes/args/fields-post-type.php:224
+msgid "ex: View product"
+msgstr ""
+
+#: includes/args/fields-post-type.php:235
+msgid "View items"
+msgstr ""
+
+#: includes/args/fields-post-type.php:236
+msgid "The view items text."
+msgstr ""
+
+#: includes/args/fields-post-type.php:240
+msgid "ex: View products"
+msgstr ""
+
+#: includes/args/fields-post-type.php:251
+#: includes/args/fields-taxonomy.php:202
+msgid "Search items"
+msgstr ""
+
+#: includes/args/fields-post-type.php:252
+#: includes/args/fields-taxonomy.php:203
+msgid "The search item text."
+msgstr ""
+
+#: includes/args/fields-post-type.php:256
+msgid "ex: Search products"
+msgstr ""
+
+#: includes/args/fields-post-type.php:267
+#: includes/args/fields-taxonomy.php:218
+msgid "Not found"
+msgstr ""
+
+#: includes/args/fields-post-type.php:268
+#: includes/args/fields-taxonomy.php:219
+msgid "The not found text."
+msgstr ""
+
+#: includes/args/fields-post-type.php:272
+msgid "ex: No product found"
+msgstr ""
+
+#: includes/args/fields-post-type.php:283
+msgid "Not found in trash"
+msgstr ""
+
+#: includes/args/fields-post-type.php:284
+msgid "The not found in trash text."
+msgstr ""
+
+#: includes/args/fields-post-type.php:288
+msgid "ex: No product found in trash"
+msgstr ""
+
+#: includes/args/fields-post-type.php:299
+#: includes/args/fields-taxonomy.php:234
+#: includes/args/fields-taxonomy.php:250
+msgid "Parent item"
+msgstr ""
+
+#: includes/args/fields-post-type.php:300
+#: includes/args/fields-taxonomy.php:235
+#: includes/args/fields-taxonomy.php:251
+msgid "The parent item text."
+msgstr ""
+
+#: includes/args/fields-post-type.php:304
+msgid "ex: Parent product"
+msgstr ""
+
+#: includes/args/fields-post-type.php:315
+#: includes/args/fields-taxonomy.php:266
+msgid "All items"
+msgstr ""
+
+#: includes/args/fields-post-type.php:316
+#: includes/args/fields-taxonomy.php:267
+msgid "The all items text."
+msgstr ""
+
+#: includes/args/fields-post-type.php:320
+msgid "ex: All products"
+msgstr ""
+
+#: includes/args/fields-post-type.php:331
+msgid "Archivies"
+msgstr ""
+
+#: includes/args/fields-post-type.php:332
+msgid "The archives text."
+msgstr ""
+
+#: includes/args/fields-post-type.php:336
+msgid "ex: Product archives"
+msgstr ""
+
+#: includes/args/fields-repeater.php:7
+msgid "Fields list"
+msgstr ""
+
+#: includes/args/fields-repeater.php:15
+msgid "Label"
+msgstr ""
+
+#: includes/args/fields-repeater.php:29
+msgid "Key"
+msgstr ""
+
+#: includes/args/fields-repeater.php:43
+msgid "Required"
+msgstr ""
+
+#: includes/args/fields-repeater.php:52
+#: includes/templates/page-migrate.php:127
+#: src/Fields/File.php:29
+msgid "Type"
+msgstr ""
+
+#: includes/args/fields-repeater.php:69
+msgid "Info"
+msgstr ""
+
+#: includes/args/fields-repeater.php:83
+msgid "Container width"
+msgstr ""
+
+#: includes/args/fields-repeater.php:102
+msgid "Container layout"
+msgstr ""
+
+#: includes/args/fields-repeater.php:107
+#: includes/args/fields-repeater.php:110
+msgid "VERTICAL"
+msgstr ""
+
+#: includes/args/fields-repeater.php:111
+msgid "HORIZONTAL"
+msgstr ""
+
+#: includes/args/fields-repeater.php:123
+msgid "Container class"
+msgstr ""
+
+#: includes/args/fields-repeater.php:137
+msgid "Container id"
+msgstr ""
+
+#: includes/args/fields-taxonomy.php:7
+msgid "Taxonomy settings"
+msgstr ""
+
+#: includes/args/fields-taxonomy.php:26
+msgid "ex: Partner"
+msgstr ""
+
+#: includes/args/fields-taxonomy.php:42
+msgid "ex: Partners"
+msgstr ""
+
+#: includes/args/fields-taxonomy.php:54
+msgid "Taxonomy ID."
+msgstr ""
+
+#: includes/args/fields-taxonomy.php:58
+msgid "ex: partner"
+msgstr ""
+
+#: includes/args/fields-taxonomy.php:70
+msgid "Permalink base for terms (if empty, plural is used)."
+msgstr ""
+
+#: includes/args/fields-taxonomy.php:74
+msgid "ex: partners"
+msgstr ""
+
+#: includes/args/fields-taxonomy.php:86
+msgid "Choose for which POST TYPE use this taxonomy."
+msgstr ""
+
+#: includes/args/fields-taxonomy.php:103
+msgid "If set to \"YES\" it will be shown in the frontend and will have a permalink and a archive template."
+msgstr ""
+
+#: includes/args/fields-taxonomy.php:115
+msgid "If set to \"YES\" it will be possible to set a parent TAXONOMY (as for the posts categories)."
+msgstr ""
+
+#: includes/args/fields-taxonomy.php:127
+msgid "ex: Add new partner"
+msgstr ""
+
+#: includes/args/fields-taxonomy.php:143
+msgid "ex: Edit partner"
+msgstr ""
+
+#: includes/args/fields-taxonomy.php:154
+msgid "New item name"
+msgstr ""
+
+#: includes/args/fields-taxonomy.php:155
+msgid "The new item name text."
+msgstr ""
+
+#: includes/args/fields-taxonomy.php:159
+msgid "ex: Partner name"
+msgstr ""
+
+#: includes/args/fields-taxonomy.php:175
+msgid "ex: View partner"
+msgstr ""
+
+#: includes/args/fields-taxonomy.php:186
+msgid "Update item"
+msgstr ""
+
+#: includes/args/fields-taxonomy.php:187
+msgid "The update item text."
+msgstr ""
+
+#: includes/args/fields-taxonomy.php:191
+msgid "ex: Update partner"
+msgstr ""
+
+#: includes/args/fields-taxonomy.php:207
+msgid "ex: Search partners"
+msgstr ""
+
+#: includes/args/fields-taxonomy.php:223
+msgid "ex: No partner found"
+msgstr ""
+
+#: includes/args/fields-taxonomy.php:239
+#: includes/args/fields-taxonomy.php:255
+msgid "ex: Parent partner"
+msgstr ""
+
+#: includes/args/fields-taxonomy.php:271
+msgid "ex: All partners"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/args/post-types-default-args.php:7
+#, php-format
+msgid "Post type created with the \"%s\" plugin."
+msgstr ""
+
+#: includes/args/post-types-default-labels.php:9
+msgctxt "post"
+msgid "Add New"
+msgstr ""
+
+#. translators: %s: post type singular or plural name.
+#: includes/args/post-types-default-labels.php:11
+#, php-format
+msgid "Add New %s"
+msgstr ""
+
+#. translators: %s: post type singular or plural name.
+#. translators: %s: taxonomy singular or plural name.
+#: includes/args/post-types-default-labels.php:13
+#: includes/args/taxonomies-default-labels.php:12
+#, php-format
+msgid "Edit %s"
+msgstr ""
+
+#. translators: %s: post type singular or plural name.
+#: includes/args/post-types-default-labels.php:15
+#, php-format
+msgid "New %s"
+msgstr ""
+
+#. translators: %s: post type singular or plural name.
+#. translators: %s: taxonomy singular or plural name.
+#: includes/args/post-types-default-labels.php:17
+#: includes/args/post-types-default-labels.php:19
+#: includes/args/taxonomies-default-labels.php:14
+#, php-format
+msgid "View %s"
+msgstr ""
+
+#. translators: %s: post type singular or plural name.
+#. translators: %s: taxonomy singular or plural name.
+#: includes/args/post-types-default-labels.php:21
+#: includes/args/taxonomies-default-labels.php:26
+#, php-format
+msgid "Search %s"
+msgstr ""
+
+#. translators: %s: post type singular or plural name.
+#. translators: %s: taxonomy singular or plural name.
+#: includes/args/post-types-default-labels.php:23
+#: includes/args/taxonomies-default-labels.php:36
+#, php-format
+msgid "No %s found."
+msgstr ""
+
+#. translators: %s: post type singular or plural name.
+#: includes/args/post-types-default-labels.php:25
+#, php-format
+msgid "No %s found in Trash."
+msgstr ""
+
+#. translators: %s: post type singular or plural name.
+#. translators: %s: taxonomy singular or plural name.
+#: includes/args/post-types-default-labels.php:27
+#: includes/args/taxonomies-default-labels.php:22
+#: includes/args/taxonomies-default-labels.php:24
+#, php-format
+msgid "Parent %s"
+msgstr ""
+
+#. translators: %s: post type singular or plural name.
+#. translators: %s: taxonomy singular or plural name.
+#: includes/args/post-types-default-labels.php:29
+#: includes/args/taxonomies-default-labels.php:10
+#, php-format
+msgid "All %s"
+msgstr ""
+
+#. translators: %s: post type singular or plural name.
+#: includes/args/post-types-default-labels.php:31
+#, php-format
+msgid "%s Archives"
+msgstr ""
+
+#. translators: %s: post type singular or plural name.
+#: includes/args/post-types-default-labels.php:33
+#, php-format
+msgid "%s Attributes"
+msgstr ""
+
+#. translators: %s: post type singular or plural name.
+#: includes/args/post-types-default-labels.php:35
+#, php-format
+msgid "Insert into %s"
+msgstr ""
+
+#. translators: %s: post type singular or plural name.
+#: includes/args/post-types-default-labels.php:37
+#, php-format
+msgid "Uploaded to this %s"
+msgstr ""
+
+#: includes/args/post-types-default-labels.php:38
+msgid "Featured image"
+msgstr ""
+
+#: includes/args/post-types-default-labels.php:39
+msgid "Set featured image"
+msgstr ""
+
+#: includes/args/post-types-default-labels.php:40
+msgid "Remove featured image"
+msgstr ""
+
+#: includes/args/post-types-default-labels.php:41
+msgid "Use as featured image"
+msgstr ""
+
+#. translators: %s: post type singular or plural name.
+#: includes/args/post-types-default-labels.php:43
+#, php-format
+msgid "Filter %s list"
+msgstr ""
+
+#. translators: %s: post type singular or plural name.
+#: includes/args/post-types-default-labels.php:45
+#, php-format
+msgid "%s list navigation"
+msgstr ""
+
+#. translators: %s: post type singular or plural name.
+#: includes/args/post-types-default-labels.php:47
+#, php-format
+msgid "%s list"
+msgstr ""
+
+#. translators: %s: post type singular or plural name.
+#: includes/args/post-types-default-labels.php:49
+#, php-format
+msgid "%s published."
+msgstr ""
+
+#. translators: %s: post type singular or plural name.
+#: includes/args/post-types-default-labels.php:51
+#, php-format
+msgid "%s published privately."
+msgstr ""
+
+#. translators: %s: post type singular or plural name.
+#: includes/args/post-types-default-labels.php:53
+#, php-format
+msgid "%s reverted to draft."
+msgstr ""
+
+#. translators: %s: post type singular or plural name.
+#: includes/args/post-types-default-labels.php:55
+#, php-format
+msgid "%s scheduled."
+msgstr ""
+
+#. translators: %s: post type singular or plural name.
+#: includes/args/post-types-default-labels.php:57
+#, php-format
+msgid "%s updated."
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/args/taxonomies-default-args.php:7
+#, php-format
+msgid "Taxonomy created with the \"%s\" plugin."
+msgstr ""
+
+#. translators: %s: taxonomy singular or plural name.
+#: includes/args/taxonomies-default-labels.php:16
+#, php-format
+msgid "Update %s"
+msgstr ""
+
+#. translators: %s: taxonomy singular or plural name.
+#: includes/args/taxonomies-default-labels.php:18
+#, php-format
+msgid "Add %s"
+msgstr ""
+
+#. translators: %s: taxonomy singular or plural name.
+#: includes/args/taxonomies-default-labels.php:20
+#, php-format
+msgid "%s name"
+msgstr ""
+
+#. translators: %s: taxonomy singular or plural name.
+#: includes/args/taxonomies-default-labels.php:28
+#, php-format
+msgid "Popular %s"
+msgstr ""
+
+#. translators: %s: taxonomy singular or plural name.
+#: includes/args/taxonomies-default-labels.php:30
+#, php-format
+msgid "Separate %s with commas"
+msgstr ""
+
+#. translators: %s: taxonomy singular or plural name.
+#: includes/args/taxonomies-default-labels.php:32
+#, php-format
+msgid "Add or remove %s"
+msgstr ""
+
+#. translators: %s: taxonomy singular or plural name.
+#: includes/args/taxonomies-default-labels.php:34
+#, php-format
+msgid "Choose from the most used %s"
+msgstr ""
+
+#. translators: %s: taxonomy singular or plural name.
+#: includes/args/taxonomies-default-labels.php:38
+#, php-format
+msgid "← Back to %s"
+msgstr ""
+
+#: includes/pro-strings.php:15
+msgid "Template"
+msgstr ""
+
+#: includes/pro-strings.php:16
+msgid "Custom templates"
+msgstr ""
+
+#: includes/pro-strings.php:17
+msgid "Add template"
+msgstr ""
+
+#: includes/pro-strings.php:18
+msgid "Add new template"
+msgstr ""
+
+#: includes/pro-strings.php:19
+msgid "New template"
+msgstr ""
+
+#: includes/pro-strings.php:20
+msgid "Edit template"
+msgstr ""
+
+#: includes/pro-strings.php:21
+msgid "View template"
+msgstr ""
+
+#: includes/pro-strings.php:22
+msgid "Search template"
+msgstr ""
+
+#: includes/pro-strings.php:23
+msgid "No template available."
+msgstr ""
+
+#: includes/pro-strings.php:24
+msgid "No template in the trash."
+msgstr ""
+
+#: includes/pro-strings.php:25
+msgid "Create and manage custom templates."
+msgstr ""
+
+#: includes/pro-strings.php:26
+msgid "Admin page"
+msgstr ""
+
+#: includes/pro-strings.php:27
+msgid "Custom admin pages"
+msgstr ""
+
+#: includes/pro-strings.php:28
+msgid "Add admin page"
+msgstr ""
+
+#: includes/pro-strings.php:29
+msgid "Add new admin page"
+msgstr ""
+
+#: includes/pro-strings.php:30
+msgid "New admin page"
+msgstr ""
+
+#: includes/pro-strings.php:31
+msgid "Edit admin page"
+msgstr ""
+
+#: includes/pro-strings.php:32
+msgid "View admin page"
+msgstr ""
+
+#: includes/pro-strings.php:33
+msgid "Search admin page"
+msgstr ""
+
+#: includes/pro-strings.php:34
+msgid "No admin page available."
+msgstr ""
+
+#: includes/pro-strings.php:35
+msgid "No admin page in the trash."
+msgstr ""
+
+#: includes/pro-strings.php:36
+msgid "Create and manage custom admin pages."
+msgstr ""
+
+#: includes/pro-strings.php:37
+msgid "Parent"
+msgstr ""
+
+#: includes/pro-strings.php:38
+msgid "Admin notice"
+msgstr ""
+
+#: includes/pro-strings.php:39
+msgid "Custom admin notices"
+msgstr ""
+
+#: includes/pro-strings.php:40
+msgid "Add admin notice"
+msgstr ""
+
+#: includes/pro-strings.php:41
+msgid "Add new admin notice"
+msgstr ""
+
+#: includes/pro-strings.php:42
+msgid "New admin notice"
+msgstr ""
+
+#: includes/pro-strings.php:43
+msgid "Edit admin notice"
+msgstr ""
+
+#: includes/pro-strings.php:44
+msgid "View admin notice"
+msgstr ""
+
+#: includes/pro-strings.php:45
+msgid "Admin notice updated"
+msgstr ""
+
+#: includes/pro-strings.php:46
+msgid "Search admin notice"
+msgstr ""
+
+#: includes/pro-strings.php:47
+msgid "No admin notice available."
+msgstr ""
+
+#: includes/pro-strings.php:48
+msgid "No admin notice in the trash."
+msgstr ""
+
+#: includes/pro-strings.php:49
+msgid "Create and manage custom admin notices."
+msgstr ""
+
+#: includes/pro-strings.php:50
+msgid "INFO"
+msgstr ""
+
+#: includes/pro-strings.php:51
+msgid "ERROR"
+msgstr ""
+
+#: includes/pro-strings.php:52
+msgid "WARNING"
+msgstr ""
+
+#: includes/pro-strings.php:53
+msgid "SUCCESS"
+msgstr ""
+
+#: includes/pro-strings.php:54
+msgid "Admin notice settings"
+msgstr ""
+
+#: includes/pro-strings.php:55
+msgid "Admin notice ID."
+msgstr ""
+
+#: includes/pro-strings.php:56
+msgid "ex: custom-notice"
+msgstr ""
+
+#: includes/pro-strings.php:57
+msgid "Choose the type of notice."
+msgstr ""
+
+#: includes/pro-strings.php:58
+msgid "Dismissible"
+msgstr ""
+
+#: includes/pro-strings.php:59
+msgid "Choose the number of days the notice will be hidden, -1 to hide it forever."
+msgstr ""
+
+#: includes/pro-strings.php:60
+msgid "ex: 3"
+msgstr ""
+
+#: includes/pro-strings.php:61
+msgid "If set to \"YES\" only the administrators can see this content, if \"NO\" all the roles with the minimum capacity of \"edit_posts\"."
+msgstr ""
+
+#: includes/pro-strings.php:62
+msgid "Buttons"
+msgstr ""
+
+#: includes/pro-strings.php:63
+msgid "Add links or buttons to the notice."
+msgstr ""
+
+#: includes/pro-strings.php:64
+msgid "Url"
+msgstr ""
+
+#: includes/pro-strings.php:65
+msgid "Target"
+msgstr ""
+
+#: includes/pro-strings.php:66
+msgid "SELF"
+msgstr ""
+
+#: includes/pro-strings.php:67
+msgid "BLANK"
+msgstr ""
+
+#: includes/pro-strings.php:68
+msgid "LINK"
+msgstr ""
+
+#: includes/pro-strings.php:69
+msgid "BUTTON"
+msgstr ""
+
+#: includes/pro-strings.php:70
+msgid "Admin page settings"
+msgstr ""
+
+#: includes/pro-strings.php:71
+msgid "Admin page ID."
+msgstr ""
+
+#: includes/pro-strings.php:72
+msgid "Parent admin page relative url."
+msgstr ""
+
+#: includes/pro-strings.php:73
+msgid "ex: /wp-admin/edit.php"
+msgstr ""
+
+#: includes/pro-strings.php:74
+msgid "Admin pages with a lower order will appear first"
+msgstr ""
+
+#: includes/pro-strings.php:75
+msgid "Choose for which POST TYPE use this template."
+msgstr ""
+
+#: includes/pro-strings.php:76
+msgid "Available fields"
+msgstr ""
+
+#: includes/pro-strings.php:77
+msgid "Available Taxonomies"
+msgstr ""
+
+#: includes/pro-strings.php:78
+msgid "Template settings"
+msgstr ""
+
+#: includes/pro-strings.php:79
+msgid "Export your custom settings"
+msgstr ""
+
+#: includes/pro-strings.php:80
+msgid "These PRO tools allow you to export your content and settings exactly like the original. Always remember to make backups when doing this type of operation."
+msgstr ""
+
+#: includes/pro-strings.php:81
+msgid "Import your custom settings"
+msgstr ""
+
+#: includes/pro-strings.php:82
+msgid "These PRO tools allow you to import your content and settings exactly like the original. Always remember to make backups when doing this type of operation."
+msgstr ""
+
+#: includes/pro-strings.php:83
+msgid "Select file to import"
+msgstr ""
+
+#: includes/pro-strings.php:84
+msgid "Search"
+msgstr ""
+
+#: includes/pro-strings.php:85
+msgid "Saved, leave empty to keep it"
+msgstr ""
+
+#: includes/pro-strings.php:86
+msgid "Remove the saved password"
+msgstr ""
+
+#: includes/pro-strings.php:87
+msgid "ON value"
+msgstr ""
+
+#: includes/pro-strings.php:88
+msgid "OFF value"
+msgstr ""
+
+#: includes/pro-strings.php:89
+msgid "Set"
+msgstr ""
+
+#: includes/pro-strings.php:90
+msgid "User role"
+msgstr ""
+
+#: includes/pro-strings.php:91
+msgid "All"
+msgstr ""
+
+#: includes/pro-strings.php:92
+msgid "<strong>Custom post types</strong> notice:"
+msgstr ""
+
+#: includes/pro-strings.php:93
+msgid "This PRO version require main plugin installed and active."
+msgstr ""
+
+#: includes/pro-strings.php:94
+msgid "Activate PRO"
+msgstr ""
+
+#: includes/pro-strings.php:95
+msgid "Click to copy"
+msgstr ""
+
+#: includes/pro-strings.php:96
+msgid "No shortcodes available"
+msgstr ""
+
+#: includes/pro-strings.php:97
+msgid "PRO license key"
+msgstr ""
+
+#: includes/pro-strings.php:98
+msgid "Save key"
+msgstr ""
+
+#: includes/pro-strings.php:99
+msgid "Valid"
+msgstr ""
+
+#: includes/pro-strings.php:100
+msgid "Not valid"
+msgstr ""
+
+#: includes/pro-strings.php:101
+msgid "Activate PRO version"
+msgstr ""
+
+#: includes/pro-strings.php:102
+msgid "An error occurred during the import process, check the system logs."
+msgstr ""
+
+#: includes/pro-strings.php:103
+msgid "The import procedure has been completed."
+msgstr ""
+
+#: includes/pro-strings.php:104
+msgid "Invalid import file."
+msgstr ""
+
+#: includes/pro-strings.php:105
+msgid "Missing required params"
+msgstr ""
+
+#. translators: %s: imported content title.
+#: includes/pro-strings.php:107
+#, php-format
+msgid "Error on import content \"%s\""
+msgstr ""
+
+#: includes/templates/modal-feedback.php:8
+msgid "Error / Bug"
+msgstr ""
+
+#: includes/templates/modal-feedback.php:9
+msgid "Safety / performance"
+msgstr ""
+
+#: includes/templates/modal-feedback.php:10
+msgid "Compatibility"
+msgstr ""
+
+#: includes/templates/modal-feedback.php:11
+msgid "Bad UI experience"
+msgstr ""
+
+#: includes/templates/modal-feedback.php:12
+msgid "Bad features"
+msgstr ""
+
+#: includes/templates/modal-feedback.php:13
+msgid "Use another plugin"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/templates/modal-feedback.php:20
+#: src/Plugin.php:90
+msgid "Send your feedback"
+msgstr ""
+
+#: includes/templates/modal-feedback.php:23
+msgid "Our mission is to improve the plugin to make it a complete and reliable tool for extending WordPress."
+msgstr ""
+
+#: includes/templates/modal-feedback.php:24
+msgid "Your anonymous feedback can help us improve. Thank you!"
+msgstr ""
+
+#: includes/templates/modal-feedback.php:27
+msgid "Choose the reasons for deactivation (multiple accepted):"
+msgstr ""
+
+#: includes/templates/modal-feedback.php:40
+msgid "Your suggestion for improvement:"
+msgstr ""
+
+#: includes/templates/modal-feedback.php:41
+msgid "..."
+msgstr ""
+
+#: includes/templates/modal-feedback.php:49
+#: src/Fields/Repeater.php:126
+#: src/Fields/Repeater.php:127
+#: src/Fields/Repeater.php:128
+msgid "Cancel"
+msgstr ""
+
+#: includes/templates/page-migrate.php:35
+msgid "Active"
+msgstr ""
+
+#: includes/templates/page-migrate.php:35
+msgid "Not active"
+msgstr ""
+
+#: includes/templates/page-migrate.php:39
+msgid "What cannot be migrated (not available in this plugin)"
+msgstr ""
+
+#: includes/templates/page-migrate.php:48
+msgid "This tool migrates the post types, taxonomies and field groups created with other plugins. The data is read from the database, also if the plugin is not active, and it is never changed or deleted."
+msgstr ""
+
+#: includes/templates/page-migrate.php:49
+msgid "The values already saved in the contents are not moved: the migrated fields use the same keys, so the values are read as they are. The notes list the differences, including the fields whose values have a different format."
+msgstr ""
+
+#. translators: 1: number of imported definitions, 2: number of skipped definitions, 3: number of errors.
+#: includes/templates/page-migrate.php:60
+#, php-format
+msgid "Migration completed: %1$d migrated, %2$d skipped, %3$d errors."
+msgstr ""
+
+#: includes/templates/page-migrate.php:70
+msgid "Migrated"
+msgstr ""
+
+#: includes/templates/page-migrate.php:71
+msgid "Skipped"
+msgstr ""
+
+#: includes/templates/page-migrate.php:72
+msgid "Errors"
+msgstr ""
+
+#: includes/templates/page-migrate.php:87
+msgid "Draft"
+msgstr ""
+
+#: includes/templates/page-migrate.php:94
+msgid "Check the migrated definitions, then deactivate the source plugin (or disable the migrated definitions in its settings): if both plugins register the same post types and taxonomies, the second registration fails, and the same fields are shown twice."
+msgstr ""
+
+#: includes/templates/page-migrate.php:117
+msgid "The plugin is active: after the migration, deactivate it or disable the migrated definitions in its settings."
+msgstr ""
+
+#: includes/templates/page-migrate.php:123
+msgid "Select all"
+msgstr ""
+
+#: includes/templates/page-migrate.php:129
+msgid "Notes"
+msgstr ""
+
+#: includes/templates/page-migrate.php:138
+msgid "Cannot be migrated."
+msgstr ""
+
+#. translators: %s: link to the existing definition.
+#: includes/templates/page-migrate.php:141
+#, php-format
+msgid "Already migrated or created with the same ID: %s."
+msgstr ""
+
+#. translators: %s: link to the existing definition.
+#: includes/templates/page-migrate.php:141
+msgid "edit"
+msgstr ""
+
+#: includes/templates/page-migrate.php:143
+msgid "Disabled in the source plugin: migrated as a draft."
+msgstr ""
+
+#. translators: %s: list of plugins.
+#: includes/templates/page-migrate.php:189
+#, php-format
+msgid "No post types, taxonomies or field groups of the supported plugins were found (%s)."
+msgstr ""
+
+#: includes/templates/page-migrate.php:193
+msgid "Status of the migrated definitions"
+msgstr ""
+
+#: includes/templates/page-migrate.php:195
+msgid "Published (active)"
+msgstr ""
+
+#: includes/templates/page-migrate.php:196
+msgid "Draft (to be checked and published)"
+msgstr ""
+
+#: includes/templates/page-migrate.php:200
+msgid "A source plugin is active: migrate the definitions as drafts and publish them after deactivating it. While both plugins are active, the published field groups also check the values saved by the source plugin, and the values in a different format (for example the dates) are emptied."
+msgstr ""
+
+#: includes/templates/page-migrate.php:202
+msgid "The definitions with an ID already used by this plugin are never overwritten. Field groups without assignment are migrated as drafts."
+msgstr ""
+
+#: includes/templates/page-migrate.php:204
+msgid "Migrate selected"
+msgstr ""
+
+#: includes/templates/page-migrate.php:208
+msgid "Other supported plugins"
+msgstr ""
+
+#: includes/templates/page-migrate.php:209
+msgid "No definitions of these plugins were found in the database."
+msgstr ""
+
+#: includes/templates/page-tools.php:7
+msgid "Export"
+msgstr ""
+
+#: includes/templates/page-tools.php:8
+msgid "Import"
+msgstr ""
+
+#: includes/templates/page-tools.php:9
+msgid "Migrate from"
+msgstr ""
+
+#: includes/templates/page-tools.php:36
+msgid "Infos"
+msgstr ""
+
+#: includes/templates/page-tools.php:49
+msgid "Documentation"
+msgstr ""
+
+#: includes/templates/page-tools.php:57
+msgid "This tool allows you to <u>import</u> all plugin settings (post types, taxonomies, field groups and templates)."
+msgstr ""
+
+#: includes/templates/page-tools.php:65
+msgid "This tool allows you to <u>export</u> all plugin settings (post types, taxonomies, field groups and templates)."
+msgstr ""
+
+#: includes/templates/page-tools.php:78
+msgid "The purpose of the plugin is to <u>extend the features of the CMS</u> by adding custom content types without writing code or knowledge of development languages."
+msgstr ""
+
+#: includes/templates/page-tools.php:81
+msgid "This plugin is <strong>FREE</strong> and the developer guarantees frequent updates (for security and compatibility), if this plugin is useful <u>please support the development</u>."
+msgstr ""
+
+#: includes/templates/page-tools.php:87
+msgid "Support the project"
+msgstr ""
+
+#: includes/templates/page-tools.php:93
+#: src/Ui.php:304
+#: src/Utils.php:434
+msgid "Get PRO version"
+msgstr ""
+
+#: includes/templates/page-tools.php:99
+#: src/Ui.php:296
+msgid "Make a Donation"
+msgstr ""
+
+#: includes/templates/page-tools.php:104
+#: src/Ui.php:290
+msgid "Write a Review"
+msgstr ""
+
+#: includes/templates/page-tools.php:109
+msgid "Other infos"
+msgstr ""
+
+#: includes/templates/page-tools.php:114
+msgid "WordPress.org Plugin Page"
+msgstr ""
+
+#: includes/templates/page-tools.php:119
+msgid "Official Support Page"
+msgstr ""
+
+#: includes/templates/page-tools.php:124
+msgid "Plugin Documentation"
+msgstr ""
+
+#: includes/templates/page-tools.php:129
+msgid "Tools"
+msgstr ""
+
+#. translators: %s: number of days.
+#: src/AdminNotices.php:106
+msgid "Dismiss notice"
+msgstr ""
+
+#. translators: %s: number of days.
+#: src/AdminNotices.php:106
+#, php-format
+msgid "Dismiss notice for %s days"
+msgstr ""
+
+#: src/AdminNotices.php:190
+msgid "Notice registration was not successful (\"id\" and \"message\" args are required)."
+msgstr ""
+
+#: src/AdminPages.php:114
+msgid "Admin page registration was not successful (\"id\" and \"title\" args are required)."
+msgstr ""
+
+#: src/AdminPages.php:134
+msgid "Admin page reserved or already registered, try a different \"id\"."
+msgstr ""
+
+#: src/AdminPages.php:168
+msgid "Admin page registration was not successful."
+msgstr ""
+
+#: src/FieldGroups.php:156
+msgid "Field group registration was not successful (\"id\" \"label\" and \"supports\" args are required)."
+msgstr ""
+
+#: src/Fields.php:730
+msgid "This meta value cannot be returned without processing:"
+msgstr ""
+
+#: src/Fields/Checkbox.php:19
+msgid "Checkbox"
+msgstr ""
+
+#: src/Fields/Checkbox.php:29
+#: src/Fields/Radio.php:29
+#: src/Fields/Select.php:39
+msgid "Options"
+msgstr ""
+
+#: src/Fields/Checkbox.php:30
+#: src/Fields/Radio.php:30
+#: src/Fields/Select.php:40
+msgid "One per row (value|label)."
+msgstr ""
+
+#: src/Fields/Color.php:19
+msgid "Color picker"
+msgstr ""
+
+#: src/Fields/Color.php:29
+msgid "Alpha color"
+msgstr ""
+
+#: src/Fields/Date.php:19
+msgid "Date picker"
+msgstr ""
+
+#: src/Fields/Email.php:19
+msgid "Email"
+msgstr ""
+
+#: src/Fields/Embed.php:19
+msgid "Embed"
+msgstr ""
+
+#: src/Fields/Field.php:186
+msgid "PRO only"
+msgstr ""
+
+#: src/Fields/File.php:19
+msgid "File upload"
+msgstr ""
+
+#: src/Fields/File.php:34
+#: src/Fields/File.php:37
+msgid "Image (all extensions)"
+msgstr ""
+
+#: src/Fields/File.php:38
+msgid "Audio (all extensions)"
+msgstr ""
+
+#: src/Fields/File.php:39
+msgid "Video (all extensions)"
+msgstr ""
+
+#: src/Fields/File.php:40
+msgid ".pdf"
+msgstr ""
+
+#: src/Fields/File.php:41
+msgid ".zip"
+msgstr ""
+
+#: src/Fields/File.php:42
+msgid ".txt"
+msgstr ""
+
+#: src/Fields/File.php:43
+msgid ".doc"
+msgstr ""
+
+#: src/Fields/File.php:89
+#: src/Fields/File.php:94
+#: src/Fields/File.php:95
+#: assets/js/backend.js:1
+msgid "Choose"
+msgstr ""
+
+#: src/Fields/File.php:99
+#: src/Fields/File.php:100
+#: src/Fields/Repeater.php:91
+#: src/Fields/Repeater.php:92
+msgid "Remove"
+msgstr ""
+
+#: src/Fields/Html.php:19
+msgid "Html"
+msgstr ""
+
+#: src/Fields/Html.php:29
+msgid "Content"
+msgstr ""
+
+#: src/Fields/Link.php:19
+msgid "Link"
+msgstr ""
+
+#: src/Fields/Map.php:19
+msgid "Map"
+msgstr ""
+
+#: src/Fields/Number.php:19
+msgid "Number"
+msgstr ""
+
+#: src/Fields/Password.php:19
+msgid "Password"
+msgstr ""
+
+#: src/Fields/PostRel.php:19
+msgid "Post relationship"
+msgstr ""
+
+#: src/Fields/PostRel.php:30
+#: src/Fields/Select.php:30
+#: src/Fields/TaxRel.php:30
+msgid "Multiple"
+msgstr ""
+
+#: src/Fields/PostRel.php:44
+msgid "Posts"
+msgstr ""
+
+#: src/Fields/Radio.php:19
+msgid "Radio"
+msgstr ""
+
+#: src/Fields/Range.php:19
+msgid "Range"
+msgstr ""
+
+#: src/Fields/Repeater.php:19
+msgid "Repeater"
+msgstr ""
+
+#: src/Fields/Repeater.php:64
+msgid "Add"
+msgstr ""
+
+#: src/Fields/Repeater.php:86
+#: src/Fields/Repeater.php:87
+msgid "Reorder"
+msgstr ""
+
+#: src/Fields/Repeater.php:131
+#: src/Fields/Repeater.php:132
+#: src/Fields/Repeater.php:133
+msgid "Confirm"
+msgstr ""
+
+#: src/Fields/Select.php:19
+msgid "Dropdown"
+msgstr ""
+
+#: src/Fields/Separator.php:19
+msgid "Separator"
+msgstr ""
+
+#: src/Fields/SwitchField.php:19
+msgid "Switch ON/OFF"
+msgstr ""
+
+#: src/Fields/TaxRel.php:19
+msgid "Taxonomy relationship"
+msgstr ""
+
+#: src/Fields/TaxRel.php:44
+msgid "Categories"
+msgstr ""
+
+#: src/Fields/Tel.php:19
+msgid "Tel"
+msgstr ""
+
+#: src/Fields/Text.php:19
+msgid "Text"
+msgstr ""
+
+#: src/Fields/Textarea.php:19
+msgid "Textarea"
+msgstr ""
+
+#: src/Fields/Textarea.php:30
+msgid "Rows"
+msgstr ""
+
+#: src/Fields/Textarea.php:47
+msgid "Columns"
+msgstr ""
+
+#: src/Fields/Time.php:19
+msgid "Time picker"
+msgstr ""
+
+#: src/Fields/Tinymce.php:19
+msgid "WYSIWYG editor"
+msgstr ""
+
+#: src/Fields/Tinymce.php:30
+msgid "Auto-resize"
+msgstr ""
+
+#: src/Fields/UserRel.php:19
+msgid "User relationship"
+msgstr ""
+
+#: src/Importer.php:89
+msgid "Content type"
+msgstr ""
+
+#: src/Importer.php:191
+msgid "Not supported."
+msgstr ""
+
+#: src/Importer.php:198
+msgid "A definition with the same ID already exists."
+msgstr ""
+
+#: src/Importers/Acf.php:45
+msgid "Field types: gallery, flexible content, clone, icon picker (date time picker migrated as text). The Google Map field (PRO) does not read the saved locations."
+msgstr ""
+
+#: src/Importers/Acf.php:46
+msgid "Repeater values: ACF saves every row in separate meta, this plugin saves the rows in one meta."
+msgstr ""
+
+#: src/Importers/Acf.php:47
+msgid "Conditional logic, default values, validation (min / max rows, character limits except for text), return formats and the \"group\" field (its sub fields are migrated as separate fields)."
+msgstr ""
+
+#: src/Importers/Acf.php:48
+msgid "Location rules other than post type, taxonomy, user, media, comment, menu item and page (post status, format, category, template, user role...)."
+msgstr ""
+
+#: src/Importers/Acf.php:49
+msgid "Field group settings: style, label and instruction placement, hide on screen."
+msgstr ""
+
+#: src/Importers/Acf.php:50
+msgid "Options pages and blocks (ACF PRO), field groups registered from PHP code or local JSON, bidirectional relationships."
+msgstr ""
+
+#: src/Importers/Acf.php:51
+msgid "Post types: menu position, \"show in menu\", capabilities, REST API base and namespace, query var and custom archive slug. Taxonomies: REST API visibility, default term, admin column and meta box settings."
+msgstr ""
+
+#: src/Importers/Acf.php:98
+#: src/Importers/CptUi.php:75
+#: src/Importers/CptUi.php:131
+#: src/Importers/Pods.php:142
+#: src/Importers/Pods.php:193
+#: src/Importers/Wck.php:98
+#: src/Importers/Wck.php:142
+msgid "Permalinks disabled in the source plugin: the definition uses the permalinks of this plugin."
+msgstr ""
+
+#. translators: %s: list of features.
+#: src/Importers/Acf.php:143
+#: src/Importers/CptUi.php:114
+#: src/Importers/MetaBox.php:163
+#: src/Importers/Pods.php:133
+#: src/Importers/Wck.php:133
+#, php-format
+msgid "Features not available in the settings of this plugin: %s."
+msgstr ""
+
+#. translators: %s: taxonomy key.
+#: src/Importers/Acf.php:150
+#: src/Importers/CptUi.php:123
+#: src/Importers/MetaBox.php:171
+#: src/Importers/Pods.php:138
+#: src/Importers/Wck.php:138
+#, php-format
+msgid "The taxonomy \"%s\" is not assigned: assign it from the taxonomy settings."
+msgstr ""
+
+#. translators: %s: archive slug.
+#: src/Importers/Acf.php:156
+#: src/Importers/CptUi.php:128
+#: src/Importers/MetaBox.php:176
+#: src/Importers/Pods.php:146
+#, php-format
+msgid "Custom archive slug \"%s\" not migrated: the archive uses the post type slug."
+msgstr ""
+
+#: src/Importers/Acf.php:159
+#: src/Importers/Acf.php:206
+#: src/Importers/CptUi.php:134
+#: src/Importers/MetaBox.php:179
+#: src/Importers/Wck.php:145
+msgid "Advanced settings (menu, capabilities, REST API base, query var...) are not migrated."
+msgstr ""
+
+#: src/Importers/Acf.php:203
+#: src/Importers/CptUi.php:72
+#: src/Importers/MetaBox.php:108
+#: src/Importers/Pods.php:190
+#: src/Importers/Wck.php:95
+msgid "The taxonomies of this plugin are always available in the REST API (block editor)."
+msgstr ""
+
+#: src/Importers/Acf.php:247
+#: src/Importers/MetaBox.php:253
+msgid "No location rule can be converted: the field group is migrated without assignment, as a draft."
+msgstr ""
+
+#. translators: %s: location rule.
+#: src/Importers/Acf.php:306
+#, php-format
+msgid "The rule \"%s\" is converted to an assignment to all the pages."
+msgstr ""
+
+#. translators: %s: list of location rules.
+#: src/Importers/Acf.php:318
+#: src/Importers/MetaBox.php:249
+#, php-format
+msgid "Location rules not migrated: %s."
+msgstr ""
+
+#. translators: %s: field label.
+#: src/Importers/Acf.php:345
+#: src/Importers/MetaBox.php:540
+#, php-format
+msgid "\"%s\": conditional logic not migrated."
+msgstr ""
+
+#. translators: %s: field label.
+#: src/Importers/Acf.php:350
+#, php-format
+msgid "\"%s\": the sub fields of the group are migrated as separate fields (same saved values)."
+msgstr ""
+
+#. translators: %s: field label.
+#: src/Importers/Acf.php:386
+#: src/Importers/MetaBox.php:330
+#: src/Importers/Wck.php:288
+#, php-format
+msgid "\"%s\": the values saved by the source plugin have a different format and are not read."
+msgstr ""
+
+#. translators: %s: field label.
+#: src/Importers/Acf.php:402
+#: src/Importers/Acf.php:526
+#: src/Importers/MetaBox.php:350
+#: src/Importers/MetaBox.php:356
+#: src/Importers/MetaBox.php:437
+#: src/Importers/Pods.php:321
+#, php-format
+msgid "\"%s\": migrated as a text field."
+msgstr ""
+
+#. translators: 1: field label, 2: post type.
+#: src/Importers/Acf.php:489
+#: src/Importers/MetaBox.php:481
+#, php-format
+msgid "\"%1$s\": only one post type can be selected, \"%2$s\" is used."
+msgstr ""
+
+#. translators: %s: field label.
+#: src/Importers/Acf.php:493
+#, php-format
+msgid "\"%s\": migrated as a post relationship, links to archives are not read."
+msgstr ""
+
+#. translators: %s: field label.
+#: src/Importers/Acf.php:504
+#: src/Importers/MetaBox.php:493
+#, php-format
+msgid "\"%s\": the terms are saved as field values, they are not assigned to the content."
+msgstr ""
+
+#. translators: %s: field label.
+#: src/Importers/Acf.php:531
+#: src/Importers/Pods.php:373
+#, php-format
+msgid "\"%s\": the values saved with the seconds (H:i:s) are not valid for this plugin (H:i)."
+msgstr ""
+
+#. translators: %s: field label.
+#: src/Importers/Acf.php:547
+#: src/Importers/MetaBox.php:514
+#: src/Importers/Pods.php:452
+#: src/Importers/Wck.php:367
+#, php-format
+msgid "\"%s\": layout field not migrated."
+msgstr ""
+
+#. translators: 1: field label, 2: field type.
+#: src/Importers/Acf.php:561
+#: src/Importers/MetaBox.php:527
+#: src/Importers/Pods.php:440
+#: src/Importers/Pods.php:460
+#: src/Importers/Wck.php:379
+#, php-format
+msgid "\"%1$s\": the \"%2$s\" field type is not available, the field is not migrated."
+msgstr ""
+
+#. translators: 1: field label, 2: file extension.
+#: src/Importers/Acf.php:594
+#, php-format
+msgid "\"%1$s\": the file type \"%2$s\" cannot be selected."
+msgstr ""
+
+#: src/Importers/CptUi.php:37
+msgid "Custom fields: Custom Post Type UI creates only post types and taxonomies."
+msgstr ""
+
+#: src/Importers/CptUi.php:38
+msgid "Post types: menu position, \"show in menu\", \"show UI\", capability type, custom supports, query var, REST API base / controller / namespace, custom archive slug, \"with front\", \"delete with user\", \"can export\" and the \"enter title here\" text."
+msgstr ""
+
+#: src/Importers/CptUi.php:39
+msgid "Built-in taxonomies (categories, tags) assigned from the post type settings."
+msgstr ""
+
+#: src/Importers/CptUi.php:40
+msgid "Taxonomies: REST API visibility, admin column, quick edit, sort, default term and meta box settings."
+msgstr ""
+
+#: src/Importers/CptUi.php:117
+#: src/Importers/MetaBox.php:166
+msgid "No editor features in the source plugin: the title is enabled."
+msgstr ""
+
+#: src/Importers/MetaBox.php:40
+msgid "Field types: key value, fieldset text, text list, autocomplete, background, sidebar, button, icon, block editor, video, OpenStreetMap, image select (migrated as radio), slider (migrated as number)."
+msgstr ""
+
+#: src/Importers/MetaBox.php:41
+msgid "Multiple files and images (image advanced, file advanced, image upload...): only one file per field. The \"taxonomy\" field assigns terms, migrated as a terms relationship saved in the field."
+msgstr ""
+
+#: src/Importers/MetaBox.php:42
+msgid "Cloneable fields (except cloneable groups, migrated as repeaters), non-cloneable groups (their sub fields are migrated as separate fields) and the values saved by Meta Box in separate rows (multiple selects, checkbox lists, multiple posts or users)."
+msgstr ""
+
+#: src/Importers/MetaBox.php:43
+msgid "Default values, validation rules, conditional logic (MB Conditional Logic), show / hide and include / exclude rules."
+msgstr ""
+
+#: src/Importers/MetaBox.php:44
+msgid "Field groups of settings pages (MB Settings Page), blocks (MB Blocks), custom tables (MB Custom Table), custom models and relationships (MB Relationships)."
+msgstr ""
+
+#: src/Importers/MetaBox.php:45
+msgid "Post types: menu position, \"show in menu\", capabilities, REST API base, query var and custom archive slug. Taxonomies: REST API visibility and admin column settings."
+msgstr ""
+
+#: src/Importers/MetaBox.php:46
+msgid "Field groups registered only from PHP code (rwmb_meta_boxes filter)."
+msgstr ""
+
+#. translators: %s: Meta Box object type.
+#: src/Importers/MetaBox.php:233
+#, php-format
+msgid "Field groups for \"%s\" are not available in this plugin."
+msgstr ""
+
+#. translators: %s: list of settings pages.
+#: src/Importers/MetaBox.php:240
+#, php-format
+msgid "Settings pages are not available in this plugin: %s."
+msgstr ""
+
+#. translators: %s: field label.
+#: src/Importers/MetaBox.php:294
+#, php-format
+msgid "\"%s\": the sub fields of the group are migrated as separate fields, the values saved in the group are not read."
+msgstr ""
+
+#. translators: %s: field label.
+#: src/Importers/MetaBox.php:332
+#, php-format
+msgid "\"%s\": Meta Box saves the multiple values in separate rows, they are not read by this plugin."
+msgstr ""
+
+#. translators: %s: field label.
+#: src/Importers/MetaBox.php:394
+#, php-format
+msgid "\"%s\": Meta Box saves the passwords encrypted, the saved values are not readable."
+msgstr ""
+
+#. translators: %s: field label.
+#: src/Importers/MetaBox.php:417
+#, php-format
+msgid "\"%s\": migrated as radio buttons, the images are not shown."
+msgstr ""
+
+#. translators: %s: field label.
+#: src/Importers/MetaBox.php:533
+#, php-format
+msgid "\"%s\": cloneable field, only one value can be saved and the saved values are not read."
+msgstr ""
+
+#: src/Importers/Pods.php:37
+msgid "Advanced content types (\"pod\"), settings pages and Pods templates, pages and helpers."
+msgstr ""
+
+#: src/Importers/Pods.php:38
+msgid "Values saved in custom tables (table storage) and the multiple values of relationships, files and multi-select lists (saved by Pods in separate rows)."
+msgstr ""
+
+#: src/Importers/Pods.php:39
+msgid "Field types: avatar, slug, relationships to other pods, comments, menus, roles and other objects. Multiple files: only one file per field."
+msgstr ""
+
+#: src/Importers/Pods.php:40
+msgid "Conditional logic, default values, validation, display formats, bidirectional relationships and the roles / capabilities restrictions of the fields."
+msgstr ""
+
+#: src/Importers/Pods.php:41
+msgid "Post types: menu position and location, capabilities, REST API base, query var, custom archive slug. Taxonomies: REST API visibility."
+msgstr ""
+
+#. translators: %s: Pods content type.
+#: src/Importers/Pods.php:103
+#, php-format
+msgid "The \"%s\" content type is not available in this plugin."
+msgstr ""
+
+#: src/Importers/Pods.php:265
+msgid "The values are saved by Pods in its own database table: they are not read by this plugin."
+msgstr ""
+
+#. translators: %s: field label.
+#: src/Importers/Pods.php:325
+#, php-format
+msgid "\"%s\": Pods saves the multiple values in separate rows, they are not read by this plugin."
+msgstr ""
+
+#. translators: 1: field label, 2: field type.
+#: src/Importers/Source.php:338
+#, php-format
+msgid "\"%1$s\": the \"%2$s\" field type requires the PRO version (the saved values are kept)."
+msgstr ""
+
+#. translators: %s: field key.
+#: src/Importers/Source.php:342
+#, php-format
+msgid "The key \"%s\" contains uppercase letters or special characters: it is changed if the field group is saved from its settings, and the values saved with the original key are no longer read."
+msgstr ""
+
+#. translators: %s: field key.
+#: src/Importers/Source.php:346
+#, php-format
+msgid "The key \"%s\" is used by more than one field."
+msgstr ""
+
+#: src/Importers/Wck.php:42
+msgid "Field types: country select, currency select. The map field (PRO) does not read the saved pins."
+msgstr ""
+
+#: src/Importers/Wck.php:43
+msgid "Meta box restrictions to specific post IDs or page templates, seamless box style, sortable option and nested repeaters (WCK PRO)."
+msgstr ""
+
+#: src/Importers/Wck.php:44
+msgid "Default values, phone formats, number steps, readonly fields and the options of the upload field."
+msgstr ""
+
+#: src/Importers/Wck.php:45
+msgid "Values of checkboxes and multiple selects (saved by WCK as text separated by commas) and dates saved in a format other than yy-mm-dd."
+msgstr ""
+
+#: src/Importers/Wck.php:46
+msgid "Post types: menu name and position, \"show in menu\", \"show in nav menus\", capability type, \"with front\" and custom archive slug."
+msgstr ""
+
+#: src/Importers/Wck.php:47
+msgid "Taxonomies: REST API visibility, admin column, tag cloud and quick edit settings."
+msgstr ""
+
+#: src/Importers/Wck.php:48
+msgid "WCK PRO modules: option pages, front-end posting, Swift templates."
+msgstr ""
+
+#. translators: %s: post type.
+#: src/Importers/Wck.php:199
+#, php-format
+msgid "Restrictions to post IDs or page templates are not migrated: the fields are shown in all the contents of \"%s\"."
+msgstr ""
+
+#: src/Plugin.php:78
+msgid "Support"
+msgstr ""
+
+#: src/Plugin.php:84
+msgid "Get PRO"
+msgstr ""
+
+#: src/Plugin.php:142
+msgid "PRO version update required."
+msgstr ""
+
+#. translators: %s: minimum version.
+#: src/Plugin.php:144
+#, php-format
+msgid "version %s or higher"
+msgstr ""
+
+#: src/PostTypes.php:230
+msgid "Post type registration was not successful (\"id\" \"singular\" and \"plural\" args are required)."
+msgstr ""
+
+#: src/PostTypes.php:250
+msgid "Post type reserved or already registered, try a different \"id\"."
+msgstr ""
+
+#: src/PostTypes.php:286
+msgid "Post type registration was not successful."
+msgstr ""
+
+#: src/Shortcodes.php:38
+#: src/Shortcodes.php:68
+#: src/Shortcodes.php:97
+#: src/Shortcodes.php:129
+msgid "Missing field \"key\"."
+msgstr ""
+
+#: src/Shortcodes.php:100
+msgid "Missing field \"term-id\"."
+msgstr ""
+
+#: src/Shortcodes.php:132
+msgid "Missing field \"option-id\"."
+msgstr ""
+
+#: src/Taxonomies.php:147
+msgid "Taxonomy registration was not successful (\"id\" \"singular\" and \"plural\" args are required)."
+msgstr ""
+
+#: src/Taxonomies.php:167
+msgid "Taxonomy reserved or already registered, try a different \"id\"."
+msgstr ""
+
+#: src/Taxonomies.php:198
+msgid "Taxonomy registration was not successful."
+msgstr ""
+
+#: src/Ui.php:196
+msgid "Post type published"
+msgstr ""
+
+#: src/Ui.php:197
+msgid "Post type saved"
+msgstr ""
+
+#: src/Ui.php:198
+msgid "Post type submitted"
+msgstr ""
+
+#: src/Ui.php:199
+msgid "Post type scheduled"
+msgstr ""
+
+#: src/Ui.php:200
+msgid "Post type draft updated"
+msgstr ""
+
+#: src/Ui.php:205
+msgid "Taxonomy published"
+msgstr ""
+
+#: src/Ui.php:206
+msgid "Taxonomy saved"
+msgstr ""
+
+#: src/Ui.php:207
+msgid "Taxonomy submitted"
+msgstr ""
+
+#: src/Ui.php:208
+msgid "Taxonomy scheduled"
+msgstr ""
+
+#: src/Ui.php:209
+msgid "Taxonomy draft updated"
+msgstr ""
+
+#: src/Ui.php:214
+msgid "Field group published"
+msgstr ""
+
+#: src/Ui.php:215
+msgid "Field group saved"
+msgstr ""
+
+#: src/Ui.php:216
+msgid "Field group submitted"
+msgstr ""
+
+#: src/Ui.php:217
+msgid "Field group scheduled"
+msgstr ""
+
+#: src/Ui.php:218
+msgid "Field group draft updated"
+msgstr ""
+
+#: src/Ui.php:221
+#: src/Ui.php:222
+msgid "Template updated"
+msgstr ""
+
+#: src/Ui.php:223
+msgid "Template published"
+msgstr ""
+
+#: src/Ui.php:224
+msgid "Template saved"
+msgstr ""
+
+#: src/Ui.php:225
+msgid "Template submitted"
+msgstr ""
+
+#: src/Ui.php:226
+msgid "Template scheduled"
+msgstr ""
+
+#: src/Ui.php:227
+msgid "Template draft updated"
+msgstr ""
+
+#: src/Ui.php:230
+#: src/Ui.php:231
+msgid "Admin page updated"
+msgstr ""
+
+#: src/Ui.php:232
+msgid "Admin page published"
+msgstr ""
+
+#: src/Ui.php:233
+msgid "Admin page saved"
+msgstr ""
+
+#: src/Ui.php:234
+msgid "Admin page submitted"
+msgstr ""
+
+#: src/Ui.php:235
+msgid "Admin page scheduled"
+msgstr ""
+
+#: src/Ui.php:236
+msgid "Admin page draft updated"
+msgstr ""
+
+#. translators: 1: current version, 2: previous version.
+#: src/Ui.php:314
+msgid "Thanks for using this plugin! Do you want to help us grow to add new features?"
+msgstr ""
+
+#. translators: 1: current version, 2: previous version.
+#: src/Ui.php:314
+#, php-format
+msgid "The new version %1$s introduces a lot of new features and improves the core of the plugin.<br>For any problems you can download the previous version %2$s from the official page of the plugin from WordPress.org (Advanced View > Previous version)."
+msgstr ""
+
+#: src/Ui.php:335
+msgid "Wow! More than 7 days of using this amazing plugin. Your support is really important."
+msgstr ""
+
+#: src/Ui.php:348
+msgid "Wow! More than 30 days of using this amazing plugin. Your support is really important."
+msgstr ""
+
+#: src/Ui.php:367
+msgid "It's time to PRO, <u>go to the next level</u>:"
+msgstr ""
+
+#: src/Ui.php:367
+msgid "now you are ready, one small step, one big change!"
+msgstr ""
+
+#: src/Ui.php:391
+msgid "<u>BLACK FRIDAY 2023</u> special limited offer"
+msgstr ""
+
+#: src/Ui.php:391
+msgid "<u>50% discount</u> on PRO version using the coupon code: <strong>BLACK-FRIDAY-2023</strong>"
+msgstr ""
+
+#: src/Utils.php:175
+msgid "Extra"
+msgstr ""
+
+#: src/Utils.php:271
+msgid "Post title"
+msgstr ""
+
+#: src/Utils.php:274
+msgid "Post content"
+msgstr ""
+
+#: src/Utils.php:277
+msgid "Post excerpt"
+msgstr ""
+
+#: src/Utils.php:280
+msgid "Post image"
+msgstr ""
+
+#: src/Utils.php:283
+msgid "Post author"
+msgstr ""
+
+#: src/Utils.php:285
+msgid "Post date"
+msgstr ""
+
+#: src/Utils.php:286
+msgid "Post modified date"
+msgstr ""
+
+#: src/Utils.php:301
+msgid "Term name"
+msgstr ""
+
+#: src/Utils.php:302
+msgid "Term description"
+msgstr ""
+
+#: src/Utils.php:429
+msgid "This feature requires the <u>PRO version</u> and a valid license key."
+msgstr ""
+
+#. translators: %s: plugin name.
+#: src/Utils.php:445
+#, php-format
+msgid "%s notice:"
+msgstr ""
+
+#: src/Utils.php:463
+msgid "See registration args"
+msgstr ""
+
+#: src/Utils.php:581
+msgid "Registration args"
+msgstr ""
+
+#: src/Utils.php:606
+msgid "Registration labels"
+msgstr ""
+
+#: src/Utils.php:631
+msgid "Advanced view"
+msgstr ""
+
+#: src/Utils.php:654
+msgid "YES"
+msgstr ""
+
+#: src/Utils.php:655
+msgid "NO"
+msgstr ""
+
+#: src/Utils.php:688
+msgid "Placeholder"
+msgstr ""
+
+#: src/Utils.php:715
+msgid "Min"
+msgstr ""
+
+#: src/Utils.php:739
+msgid "Max"
+msgstr ""
+
+#: src/Utils.php:761
+msgid "Prepend"
+msgstr ""
+
+#: src/Utils.php:783
+msgid "Append"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Add file"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Choose file"
+msgstr ""
